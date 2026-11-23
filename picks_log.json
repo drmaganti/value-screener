@@ -4911,13 +4911,13 @@
       "outcomes": {
         "1w": 0.69,
         "1m": -1.76,
-        "3m": null,
+        "3m": 12.34,
         "6m": null
       },
       "outcomes_bench": {
         "1w": -1.37,
         "1m": -3.11,
-        "3m": null,
+        "3m": -4.69,
         "6m": null
       },
       "legacy_outcomes_snapshot": {
@@ -4934,11 +4934,13 @@
       },
       "corrected_outcomes": {
         "1w": 2.46,
-        "1m": -1.76
+        "1m": -1.76,
+        "3m": 12.34
       },
       "corrected_outcomes_bench": {
         "1w": -1.19,
-        "1m": -2.41
+        "1m": -2.41,
+        "3m": -4.0
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
@@ -4977,13 +4979,13 @@
       "outcomes": {
         "1w": 3.37,
         "1m": -6.61,
-        "3m": null,
+        "3m": 4.21,
         "6m": null
       },
       "outcomes_bench": {
         "1w": -1.37,
         "1m": -3.11,
-        "3m": null,
+        "3m": -4.69,
         "6m": null
       },
       "legacy_outcomes_snapshot": {
@@ -5000,11 +5002,13 @@
       },
       "corrected_outcomes": {
         "1w": 5.78,
-        "1m": -6.61
+        "1m": -6.61,
+        "3m": 4.21
       },
       "corrected_outcomes_bench": {
         "1w": -1.19,
-        "1m": -2.41
+        "1m": -2.41,
+        "3m": -4.0
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
@@ -5043,13 +5047,13 @@
       "outcomes": {
         "1w": 13.43,
         "1m": 2.89,
-        "3m": null,
+        "3m": -9.62,
         "6m": null
       },
       "outcomes_bench": {
         "1w": -1.37,
         "1m": -3.11,
-        "3m": null,
+        "3m": -4.69,
         "6m": null
       },
       "legacy_outcomes_snapshot": {
@@ -5066,11 +5070,13 @@
       },
       "corrected_outcomes": {
         "1w": 15.28,
-        "1m": 2.89
+        "1m": 2.89,
+        "3m": -9.62
       },
       "corrected_outcomes_bench": {
         "1w": -0.38,
-        "1m": -2.93
+        "1m": -2.93,
+        "3m": -0.72
       },
       "corrected_benchmark": "XIU.TO",
       "corrected_method": "exact-horizon:first-close-on-or-after",
@@ -5109,13 +5115,13 @@
       "outcomes": {
         "1w": 1.35,
         "1m": -5.83,
-        "3m": null,
+        "3m": 12.31,
         "6m": null
       },
       "outcomes_bench": {
         "1w": -1.37,
         "1m": -3.11,
-        "3m": null,
+        "3m": -4.69,
         "6m": null
       },
       "legacy_outcomes_snapshot": {
@@ -5132,11 +5138,13 @@
       },
       "corrected_outcomes": {
         "1w": 1.27,
-        "1m": -5.83
+        "1m": -5.83,
+        "3m": 12.31
       },
       "corrected_outcomes_bench": {
         "1w": -1.19,
-        "1m": -2.41
+        "1m": -2.41,
+        "3m": -4.0
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
@@ -5175,13 +5183,13 @@
       "outcomes": {
         "1w": 3.12,
         "1m": -6.13,
-        "3m": null,
+        "3m": 21.13,
         "6m": null
       },
       "outcomes_bench": {
         "1w": -1.37,
         "1m": -3.11,
-        "3m": null,
+        "3m": -4.69,
         "6m": null
       },
       "legacy_outcomes_snapshot": {
@@ -5198,11 +5206,13 @@
       },
       "corrected_outcomes": {
         "1w": 4.05,
-        "1m": -6.13
+        "1m": -6.13,
+        "3m": 21.13
       },
       "corrected_outcomes_bench": {
         "1w": -1.19,
-        "1m": -2.41
+        "1m": -2.41,
+        "3m": -4.0
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
@@ -5241,13 +5251,13 @@
       "outcomes": {
         "1w": -1.83,
         "1m": 2.31,
-        "3m": null,
+        "3m": 8.83,
         "6m": null
       },
       "outcomes_bench": {
         "1w": -1.37,
         "1m": -3.11,
-        "3m": null,
+        "3m": -4.69,
         "6m": null
       },
       "legacy_outcomes_snapshot": {
@@ -5264,11 +5274,13 @@
       },
       "corrected_outcomes": {
         "1w": 0.05,
-        "1m": 2.31
+        "1m": 2.31,
+        "3m": 8.83
       },
       "corrected_outcomes_bench": {
         "1w": -1.19,
-        "1m": -2.41
+        "1m": -2.41,
+        "3m": -4.0
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
@@ -5307,13 +5319,13 @@
       "outcomes": {
         "1w": 9.51,
         "1m": 13.81,
-        "3m": null,
+        "3m": 4.14,
         "6m": null
       },
       "outcomes_bench": {
         "1w": -1.37,
         "1m": -3.11,
-        "3m": null,
+        "3m": -4.69,
         "6m": null
       },
       "legacy_outcomes_snapshot": {
@@ -5330,11 +5342,13 @@
       },
       "corrected_outcomes": {
         "1w": 8.63,
-        "1m": 13.81
+        "1m": 13.81,
+        "3m": 4.14
       },
       "corrected_outcomes_bench": {
         "1w": -0.38,
-        "1m": -2.93
+        "1m": -2.93,
+        "3m": -0.72
       },
       "corrected_benchmark": "XIU.TO",
       "corrected_method": "exact-horizon:first-close-on-or-after",
@@ -5372,13 +5386,13 @@
       "outcomes": {
         "1w": -5.0,
         "1m": -15.29,
-        "3m": null,
+        "3m": -27.98,
         "6m": null
       },
       "outcomes_bench": {
         "1w": -1.37,
         "1m": -3.11,
-        "3m": null,
+        "3m": -4.69,
         "6m": null
       },
       "legacy_outcomes_snapshot": {
@@ -5395,11 +5409,13 @@
       },
       "corrected_outcomes": {
         "1w": -7.65,
-        "1m": -15.29
+        "1m": -15.29,
+        "3m": -27.98
       },
       "corrected_outcomes_bench": {
         "1w": -1.19,
-        "1m": -2.41
+        "1m": -2.41,
+        "3m": -4.0
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
@@ -5438,13 +5454,13 @@
       "outcomes": {
         "1w": 6.53,
         "1m": -2.29,
-        "3m": null,
+        "3m": 14.17,
         "6m": null
       },
       "outcomes_bench": {
         "1w": -1.37,
         "1m": -3.11,
-        "3m": null,
+        "3m": -4.69,
         "6m": null
       },
       "legacy_outcomes_snapshot": {
@@ -5461,11 +5477,13 @@
       },
       "corrected_outcomes": {
         "1w": 8.44,
-        "1m": -2.29
+        "1m": -2.29,
+        "3m": 14.17
       },
       "corrected_outcomes_bench": {
         "1w": -1.19,
-        "1m": -2.41
+        "1m": -2.41,
+        "3m": -4.0
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
@@ -5504,13 +5522,13 @@
       "outcomes": {
         "1w": -0.68,
         "1m": -0.74,
-        "3m": null,
+        "3m": 7.97,
         "6m": null
       },
       "outcomes_bench": {
         "1w": -1.37,
         "1m": -3.11,
-        "3m": null,
+        "3m": -4.69,
         "6m": null
       },
       "legacy_outcomes_snapshot": {
@@ -5527,11 +5545,13 @@
       },
       "corrected_outcomes": {
         "1w": 0.97,
-        "1m": -0.74
+        "1m": -0.74,
+        "3m": 7.97
       },
       "corrected_outcomes_bench": {
         "1w": -1.19,
-        "1m": -2.41
+        "1m": -2.41,
+        "3m": -4.0
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
@@ -6180,13 +6200,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -3.75,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 0.63,
         "1m": null,
         "3m": null,
         "6m": null
@@ -6240,13 +6260,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 4.96,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 0.63,
         "1m": null,
         "3m": null,
         "6m": null
@@ -6300,13 +6320,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -2.62,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 0.63,
         "1m": null,
         "3m": null,
         "6m": null
@@ -6360,13 +6380,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 1.18,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 0.63,
         "1m": null,
         "3m": null,
         "6m": null
@@ -6420,13 +6440,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 4.62,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 0.63,
         "1m": null,
         "3m": null,
         "6m": null
@@ -6479,13 +6499,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -19.24,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 0.63,
         "1m": null,
         "3m": null,
         "6m": null
@@ -6539,13 +6559,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -1.01,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 0.63,
         "1m": null,
         "3m": null,
         "6m": null
@@ -6598,13 +6618,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -2.23,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 0.63,
         "1m": null,
         "3m": null,
         "6m": null
@@ -6657,13 +6677,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -0.69,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 0.63,
         "1m": null,
         "3m": null,
         "6m": null
@@ -6717,13 +6737,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 4.36,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 0.32,
         "1m": null,
         "3m": null,
         "6m": null
@@ -7360,6 +7380,653 @@
           "ps": 81.4,
           "vs_sector": 76.4,
           "analyst_upside": 11.3,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "NEM",
+      "name": "Newmont Corporation",
+      "exchange": "NYSE",
+      "sector": "Basic Materials",
+      "pick_date": "2026-11-23",
+      "pick_price": 94.68,
+      "benchmark": "SPY",
+      "bench_at_pick": 689.81,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 81.0,
+      "signals": {
+        "technical": 53.9,
+        "valuation": 84.1,
+        "quality": 100.0,
+        "catalyst": 80.0,
+        "pullback_pct": 0.298,
+        "rsi": 36,
+        "days_in_decline": 62,
+        "return_20d": -13.03,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 23.8,
+          "maturity": 15.3,
+          "rsi_stability": 14.8,
+          "stabilization": 0.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "sector",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Sector-wide selloff in gold miners due to falling bullion prices.",
+        "catalyst_evidence": "Newmont (NEM) Slides With Metals Sell Off, Is It Trading At A 26% Discount?",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 87.2,
+          "fcf_yield": 100.0,
+          "ev_ebitda": 100.0,
+          "pb": 55.8,
+          "ps": 61.5,
+          "vs_sector": 68.5,
+          "analyst_upside": 100.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "TECK-B.TO",
+      "name": "TECK RESOURCES LIMITED CL B",
+      "exchange": "Toronto",
+      "sector": "Basic Materials",
+      "pick_date": "2026-11-23",
+      "pick_price": 69.39,
+      "benchmark": "XIU.TO",
+      "bench_at_pick": 50.32,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 81.0,
+      "signals": {
+        "technical": 45.9,
+        "valuation": 92.7,
+        "quality": 100.0,
+        "catalyst": 90.0,
+        "pullback_pct": 0.3,
+        "rsi": 29,
+        "days_in_decline": 52,
+        "return_20d": -16.07,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 24.0,
+          "maturity": 13.7,
+          "rsi_stability": 8.2,
+          "stabilization": 0.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "market",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 429 (provider cooldown); Broad-market weakness.",
+        "catalyst_evidence": "Should you buy copper\u2019s dip? Here\u2019s why UBS favors long position",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 429 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 100.0,
+          "fcf_yield": 68.7,
+          "ev_ebitda": 100.0,
+          "pb": 95.8,
+          "ps": 82.1,
+          "vs_sector": 95.0,
+          "analyst_upside": 100.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "PHM",
+      "name": "PulteGroup, Inc.",
+      "exchange": "NYSE",
+      "sector": "Consumer Cyclical",
+      "pick_date": "2026-11-23",
+      "pick_price": 124.67,
+      "benchmark": "SPY",
+      "bench_at_pick": 689.81,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 77.8,
+      "signals": {
+        "technical": 72.4,
+        "valuation": 67.9,
+        "quality": 85.7,
+        "catalyst": 90.0,
+        "pullback_pct": 0.12,
+        "rsi": 41,
+        "days_in_decline": 194,
+        "return_20d": 2.87,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 2.4,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 8,
+        "quality_observations": 7,
+        "catalyst_category": "market",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Rising mortgage rates and falling home sales have pressured PulteGroup stock.",
+        "catalyst_evidence": "Existing-Home Sales Fall to Lowest Level Since 2010 as Mortgage Rates Take Their Toll",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 64.4,
+          "fcf_yield": 24.0,
+          "ev_ebitda": 75.6,
+          "pb": 81.0,
+          "ps": 93.8,
+          "vs_sector": 86.6,
+          "analyst_upside": 17.7,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "FDX",
+      "name": "FedEx Corporation",
+      "exchange": "NYSE",
+      "sector": "Industrials",
+      "pick_date": "2026-11-23",
+      "pick_price": 303.99,
+      "benchmark": "SPY",
+      "bench_at_pick": 689.81,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 77.7,
+      "signals": {
+        "technical": 61.7,
+        "valuation": 79.9,
+        "quality": 85.7,
+        "catalyst": 80.0,
+        "pullback_pct": 0.101,
+        "rsi": 41,
+        "days_in_decline": 70,
+        "return_20d": 1.76,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 0.1,
+          "maturity": 16.7,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 8,
+        "quality_observations": 7,
+        "catalyst_category": "sector",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Sector rotation pressure on logistics stocks.",
+        "catalyst_evidence": "Is UPS Stock Riskier Than Its Rally Suggests?",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 44.3,
+          "fcf_yield": 84.9,
+          "ev_ebitda": 89.7,
+          "pb": 73.6,
+          "ps": 100.0,
+          "vs_sector": 97.2,
+          "analyst_upside": 49.6,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "CVS",
+      "name": "CVS Health Corporation",
+      "exchange": "NYSE",
+      "sector": "Healthcare",
+      "pick_date": "2026-11-23",
+      "pick_price": 80.84,
+      "benchmark": "SPY",
+      "bench_at_pick": 689.81,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 77.6,
+      "signals": {
+        "technical": 55.7,
+        "valuation": 95.3,
+        "quality": 71.4,
+        "catalyst": 80.0,
+        "pullback_pct": 0.259,
+        "rsi": 39,
+        "days_in_decline": 87,
+        "return_20d": -13.51,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 19.1,
+          "maturity": 19.5,
+          "rsi_stability": 17.1,
+          "stabilization": 0.0
+        },
+        "fscore": 6,
+        "quality_observations": 7,
+        "catalyst_category": "sector",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Sector-wide pressure from Medicare Advantage payment concerns is weighing on CVS.",
+        "catalyst_evidence": "Health insurer stocks slide as Medicare Advantage proposal threatens payments",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 100.0,
+          "fcf_yield": 100.0,
+          "ev_ebitda": 72.4,
+          "pb": 92.9,
+          "ps": 100.0,
+          "vs_sector": 97.1,
+          "analyst_upside": 100.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "TMUS",
+      "name": "T-Mobile US, Inc.",
+      "exchange": "NasdaqGS",
+      "sector": "Communication Services",
+      "pick_date": "2026-11-23",
+      "pick_price": 165.6,
+      "benchmark": "SPY",
+      "bench_at_pick": 689.81,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 77.6,
+      "signals": {
+        "technical": 87.3,
+        "valuation": 74.2,
+        "quality": 71.4,
+        "catalyst": 80.0,
+        "pullback_pct": 0.244,
+        "rsi": 58,
+        "days_in_decline": 180,
+        "return_20d": 13.01,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 17.3,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 6,
+        "quality_observations": 7,
+        "catalyst_category": "sector",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Sector rotation pressure from competitors and new entrants.",
+        "catalyst_evidence": "Musk Says AT&T and Verizon May \u201cLose Some Revenue\u201d as Starlink\u2019s Phone Service Gets 40x the Bandwidth",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 46.6,
+          "fcf_yield": 100.0,
+          "ev_ebitda": 87.0,
+          "pb": 46.9,
+          "ps": 87.6,
+          "vs_sector": 51.3,
+          "analyst_upside": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "ABX.TO",
+      "name": "BARRICK MINING CORPORATION",
+      "exchange": "Toronto",
+      "sector": "Basic Materials",
+      "pick_date": "2026-11-23",
+      "pick_price": 45.24,
+      "benchmark": "XIU.TO",
+      "bench_at_pick": 50.32,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 77.1,
+      "signals": {
+        "technical": 67.3,
+        "valuation": 87.2,
+        "quality": 100.0,
+        "catalyst": 30.0,
+        "pullback_pct": 0.36,
+        "rsi": 33,
+        "days_in_decline": 205,
+        "return_20d": -15.22,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 30.0,
+          "maturity": 25.0,
+          "rsi_stability": 12.3,
+          "stabilization": 0.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 429 (provider cooldown); Insufficient news evidence.",
+        "catalyst_evidence": "",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 429 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 100.0,
+          "fcf_yield": 75.6,
+          "ev_ebitda": 100.0,
+          "pb": 77.4,
+          "ps": 65.5,
+          "vs_sector": 79.0,
+          "analyst_upside": 100.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "PCG",
+      "name": "Pacific Gas & Electric Co.",
+      "exchange": "NYSE",
+      "sector": "Utilities",
+      "pick_date": "2026-11-23",
+      "pick_price": 13.78,
+      "benchmark": "SPY",
+      "bench_at_pick": 689.81,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 77.0,
+      "signals": {
+        "technical": 90.6,
+        "valuation": 82.1,
+        "quality": 57.1,
+        "catalyst": 80.0,
+        "pullback_pct": 0.272,
+        "rsi": 60,
+        "days_in_decline": 184,
+        "return_20d": 9.11,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 20.6,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 5,
+        "quality_observations": 7,
+        "catalyst_category": "sector",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Sector pressure from wildfire risk and regulatory scrutiny.",
+        "catalyst_evidence": "California\u2019s Wildfire Crisis Is Threatening Its Energy Future",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 97.1,
+          "fcf_yield": 0.0,
+          "ev_ebitda": 77.1,
+          "pb": 100.0,
+          "ps": 97.5,
+          "vs_sector": 95.4,
+          "analyst_upside": 89.4,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "IT",
+      "name": "Gartner, Inc.",
+      "exchange": "NYSE",
+      "sector": "Technology",
+      "pick_date": "2026-11-23",
+      "pick_price": 174.49,
+      "benchmark": "SPY",
+      "bench_at_pick": 689.81,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 76.8,
+      "signals": {
+        "technical": 58.8,
+        "valuation": 80.7,
+        "quality": 83.3,
+        "catalyst": 80.0,
+        "pullback_pct": 0.315,
+        "rsi": 14,
+        "days_in_decline": 225,
+        "return_20d": -24.23,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 25.8,
+          "maturity": 25.0,
+          "rsi_stability": 0.0,
+          "stabilization": 8.0
+        },
+        "fscore": 8,
+        "quality_observations": 6,
+        "catalyst_category": "sector",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Sector pressure as AI server forecast fails to lift the stock, leading to a slide despite positive outlook.",
+        "catalyst_evidence": "Super Micro Slides 7% Despite Gartner\u2019s $957 Billion AI Server Forecast; Dell Falls 4%, Hewlett Packard Enterprise Dips",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 5,
+        "valuation_parts": {
+          "earnings_yield": 71.4,
+          "fcf_yield": 100.0,
+          "ev_ebitda": 78.6,
+          "ps": 89.9,
+          "vs_sector": 100.0,
+          "analyst_upside": 44.2
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "T",
+      "name": "AT&T Inc.",
+      "exchange": "NYSE",
+      "sector": "Communication Services",
+      "pick_date": "2026-11-23",
+      "pick_price": 22.31,
+      "benchmark": "SPY",
+      "bench_at_pick": 689.81,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 76.6,
+      "signals": {
+        "technical": 80.3,
+        "valuation": 87.5,
+        "quality": 57.1,
+        "catalyst": 80.0,
+        "pullback_pct": 0.206,
+        "rsi": 67,
+        "days_in_decline": 165,
+        "return_20d": 6.59,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 12.7,
+          "maturity": 25.0,
+          "rsi_stability": 22.5,
+          "stabilization": 20.0
+        },
+        "fscore": 5,
+        "quality_observations": 7,
+        "catalyst_category": "sector",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Sector rotation pressure from telecom competition and Starlink\u2019s impact on revenue",
+        "catalyst_evidence": "Musk Says AT&T and Verizon May \u201cLose Some Revenue\u201d as Starlink\u2019s Phone Service Gets 40x the Bandwidth",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 76.9,
+          "fcf_yield": 85.1,
+          "ev_ebitda": 96.0,
+          "pb": 89.7,
+          "ps": 97.6,
+          "vs_sector": 86.8,
+          "analyst_upside": 67.6,
           "yield_vs_history": 100.0
         }
       },
