@@ -56,7 +56,7 @@
       },
       "corrected_benchmark": "XIU.TO",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 51.6884
+      "corrected_bench_at_pick": 51.3869
     },
     {
       "ticker": "APA",
@@ -288,7 +288,7 @@
       },
       "corrected_benchmark": "XIU.TO",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 51.6884
+      "corrected_bench_at_pick": 51.3869
     },
     {
       "ticker": "GEN",
@@ -578,7 +578,7 @@
       },
       "corrected_benchmark": "XIU.TO",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 51.6884
+      "corrected_bench_at_pick": 51.3869
     },
     {
       "ticker": "AVGO",
@@ -810,7 +810,7 @@
       },
       "corrected_benchmark": "XIU.TO",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 51.4795
+      "corrected_bench_at_pick": 51.1792
     },
     {
       "ticker": "SWKS",
@@ -1833,7 +1833,7 @@
       },
       "corrected_benchmark": "XIU.TO",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 52.0067
+      "corrected_bench_at_pick": 51.7034
     },
     {
       "ticker": "CTSH",
@@ -2577,7 +2577,7 @@
       },
       "corrected_benchmark": "XIU.TO",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 52.4643
+      "corrected_bench_at_pick": 52.1583
     },
     {
       "ticker": "BSX",
@@ -3253,7 +3253,7 @@
       },
       "corrected_benchmark": "XIU.TO",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 52.8722
+      "corrected_bench_at_pick": 52.5638
     },
     {
       "ticker": "CRM",
@@ -4198,7 +4198,7 @@
       },
       "corrected_benchmark": "XIU.TO",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 52.4842
+      "corrected_bench_at_pick": 52.1781
     },
     {
       "ticker": "CVX",
@@ -4741,7 +4741,7 @@
       },
       "corrected_benchmark": "XIU.TO",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 53.9863
+      "corrected_bench_at_pick": 53.6714
     },
     {
       "ticker": "APA",
@@ -5080,7 +5080,7 @@
       },
       "corrected_benchmark": "XIU.TO",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 54.3941
+      "corrected_bench_at_pick": 54.0769
     },
     {
       "ticker": "HST",
@@ -5352,7 +5352,7 @@
       },
       "corrected_benchmark": "XIU.TO",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 54.3941
+      "corrected_bench_at_pick": 54.0769
     },
     {
       "ticker": "FSLR",
@@ -6801,13 +6801,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -0.97,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -4.25,
         "1m": null,
         "3m": null,
         "6m": null
@@ -6866,13 +6866,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -0.96,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -4.25,
         "1m": null,
         "3m": null,
         "6m": null
@@ -6931,13 +6931,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -11.34,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -5.96,
         "1m": null,
         "3m": null,
         "6m": null
@@ -6996,13 +6996,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -0.7,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -5.96,
         "1m": null,
         "3m": null,
         "6m": null
@@ -7060,13 +7060,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -6.08,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -4.25,
         "1m": null,
         "3m": null,
         "6m": null
@@ -7124,13 +7124,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -89.54,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -4.25,
         "1m": null,
         "3m": null,
         "6m": null
@@ -7189,13 +7189,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -9.07,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -4.25,
         "1m": null,
         "3m": null,
         "6m": null
@@ -7254,13 +7254,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -10.3,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -4.25,
         "1m": null,
         "3m": null,
         "6m": null
@@ -7319,13 +7319,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -0.22,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -4.25,
         "1m": null,
         "3m": null,
         "6m": null
@@ -7384,13 +7384,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -7.3,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -4.25,
         "1m": null,
         "3m": null,
         "6m": null
@@ -7449,13 +7449,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 11.74,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 6.2,
         "1m": null,
         "3m": null,
         "6m": null
@@ -7514,13 +7514,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 10.95,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 3.56,
         "1m": null,
         "3m": null,
         "6m": null
@@ -7579,13 +7579,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 6.76,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 6.2,
         "1m": null,
         "3m": null,
         "6m": null
@@ -7644,13 +7644,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 2.43,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 6.2,
         "1m": null,
         "3m": null,
         "6m": null
@@ -7709,13 +7709,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 2.41,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 6.2,
         "1m": null,
         "3m": null,
         "6m": null
@@ -7773,13 +7773,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 1.45,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 6.2,
         "1m": null,
         "3m": null,
         "6m": null
@@ -7838,13 +7838,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 13.02,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 3.56,
         "1m": null,
         "3m": null,
         "6m": null
@@ -7903,13 +7903,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 4.44,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 6.2,
         "1m": null,
         "3m": null,
         "6m": null
@@ -7966,13 +7966,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 5.23,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 6.2,
         "1m": null,
         "3m": null,
         "6m": null
@@ -8027,6 +8027,655 @@
           "ps": 97.6,
           "vs_sector": 86.8,
           "analyst_upside": 67.6,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": 2.48,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": 6.2,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "HPE",
+      "name": "Hewlett Packard Enterprise Comp",
+      "exchange": "NYSE",
+      "sector": "Technology",
+      "pick_date": "2026-11-30",
+      "pick_price": 44.95,
+      "benchmark": "SPY",
+      "bench_at_pick": 731.29,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 82.9,
+      "signals": {
+        "technical": 73.8,
+        "valuation": 85.4,
+        "quality": 100.0,
+        "catalyst": 80.0,
+        "pullback_pct": 0.388,
+        "rsi": 46,
+        "days_in_decline": 35,
+        "return_20d": -18.41,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 30.0,
+          "maturity": 10.8,
+          "rsi_stability": 25.0,
+          "stabilization": 8.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "sector",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Tariff concerns could negatively impact HPE\u2019s business",
+        "catalyst_evidence": "How New Tariffs Could Hit Arista, HPE, And Super Micro Stock",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 55.0,
+          "fcf_yield": 75.4,
+          "ev_ebitda": 86.2,
+          "pb": 71.5,
+          "ps": 96.3,
+          "vs_sector": 99.1,
+          "analyst_upside": 100.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "FOXA",
+      "name": "Fox Corporation",
+      "exchange": "NasdaqGS",
+      "sector": "Communication Services",
+      "pick_date": "2026-11-30",
+      "pick_price": 64.79,
+      "benchmark": "SPY",
+      "bench_at_pick": 731.29,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 81.2,
+      "signals": {
+        "technical": 74.9,
+        "valuation": 70.7,
+        "quality": 100.0,
+        "catalyst": 80.0,
+        "pullback_pct": 0.141,
+        "rsi": 41,
+        "days_in_decline": 226,
+        "return_20d": 2.45,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 4.9,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "sector",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Sector rotation pressure from streaming competition.",
+        "catalyst_evidence": "Disney Stops Reporting Streaming Profit. Should You Worry?",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 62.3,
+          "fcf_yield": 17.8,
+          "ev_ebitda": 100.0,
+          "pb": 70.2,
+          "ps": 85.0,
+          "vs_sector": 61.7,
+          "analyst_upside": 68.7,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "INTU",
+      "name": "Intuit Inc.",
+      "exchange": "NasdaqGS",
+      "sector": "Technology",
+      "pick_date": "2026-11-30",
+      "pick_price": 268.23,
+      "benchmark": "SPY",
+      "bench_at_pick": 731.29,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 79.8,
+      "signals": {
+        "technical": 55.0,
+        "valuation": 74.5,
+        "quality": 100.0,
+        "catalyst": 90.0,
+        "pullback_pct": 0.598,
+        "rsi": 18,
+        "days_in_decline": 232,
+        "return_20d": -21.36,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 30.0,
+          "maturity": 25.0,
+          "rsi_stability": 0.0,
+          "stabilization": 0.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "market",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "A broad market selloff impacted Intuit shares.",
+        "catalyst_evidence": "Investors Heavily Search Intuit Inc. (INTU): Here is What You Need to Know",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 50.7,
+          "fcf_yield": 100.0,
+          "ev_ebitda": 63.2,
+          "pb": 27.7,
+          "ps": 68.2,
+          "vs_sector": 91.5,
+          "analyst_upside": 94.3,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "VLO",
+      "name": "Valero Energy Corporation",
+      "exchange": "NYSE",
+      "sector": "Energy",
+      "pick_date": "2026-11-30",
+      "pick_price": 335.33,
+      "benchmark": "SPY",
+      "bench_at_pick": 731.29,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 79.7,
+      "signals": {
+        "technical": 63.5,
+        "valuation": 85.2,
+        "quality": 85.7,
+        "catalyst": 80.0,
+        "pullback_pct": 0.268,
+        "rsi": 40,
+        "days_in_decline": 32,
+        "return_20d": -15.79,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 20.2,
+          "maturity": 10.3,
+          "rsi_stability": 25.0,
+          "stabilization": 8.0
+        },
+        "fscore": 8,
+        "quality_observations": 7,
+        "catalyst_category": "sector",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Sector-wide pressure from lower oil prices reshaping refining margins.",
+        "catalyst_evidence": "3 Refining Stocks Retail Investors Are Watching As Lower Oil Reshapes Margins",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 100.0,
+          "fcf_yield": 100.0,
+          "ev_ebitda": 100.0,
+          "pb": 41.4,
+          "ps": 100.0,
+          "vs_sector": 73.9,
+          "analyst_upside": 66.5,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "PSX",
+      "name": "Phillips 66",
+      "exchange": "NYSE",
+      "sector": "Energy",
+      "pick_date": "2026-11-30",
+      "pick_price": 245.81,
+      "benchmark": "SPY",
+      "bench_at_pick": 731.29,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 77.0,
+      "signals": {
+        "technical": 51.6,
+        "valuation": 84.2,
+        "quality": 85.7,
+        "catalyst": 80.0,
+        "pullback_pct": 0.169,
+        "rsi": 44,
+        "days_in_decline": 32,
+        "return_20d": -12.64,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 8.3,
+          "maturity": 10.3,
+          "rsi_stability": 25.0,
+          "stabilization": 8.0
+        },
+        "fscore": 8,
+        "quality_observations": 7,
+        "catalyst_category": "sector",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Declining gasoline prices are putting pressure on refining margins, contributing to the stock\u2019s weakness.",
+        "catalyst_evidence": "Gasoline Prices Decline for 32nd Straight Day",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 100.0,
+          "fcf_yield": 100.0,
+          "ev_ebitda": 99.5,
+          "pb": 55.2,
+          "ps": 100.0,
+          "vs_sector": 71.4,
+          "analyst_upside": 47.9,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "FOX",
+      "name": "Fox Corporation",
+      "exchange": "NasdaqGS",
+      "sector": "Communication Services",
+      "pick_date": "2026-11-30",
+      "pick_price": 57.88,
+      "benchmark": "SPY",
+      "bench_at_pick": 731.29,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 76.6,
+      "signals": {
+        "technical": 74.4,
+        "valuation": 80.6,
+        "quality": 100.0,
+        "catalyst": 30.0,
+        "pullback_pct": 0.137,
+        "rsi": 41,
+        "days_in_decline": 227,
+        "return_20d": 2.99,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 4.4,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Insufficient evidence to determine cause of weakness.",
+        "catalyst_evidence": "No relevant headline",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 74.8,
+          "fcf_yield": 41.3,
+          "ev_ebitda": 100.0,
+          "pb": 76.0,
+          "ps": 94.9,
+          "vs_sector": 77.2,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "EXE",
+      "name": "Expand Energy Corporation",
+      "exchange": "NasdaqGS",
+      "sector": "Energy",
+      "pick_date": "2026-11-30",
+      "pick_price": 87.26,
+      "benchmark": "SPY",
+      "bench_at_pick": 731.29,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 76.3,
+      "signals": {
+        "technical": 70.7,
+        "valuation": 94.1,
+        "quality": 85.7,
+        "catalyst": 30.0,
+        "pullback_pct": 0.273,
+        "rsi": 55,
+        "days_in_decline": 248,
+        "return_20d": -3.0,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 20.7,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 0.0
+        },
+        "fscore": 8,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Insufficient evidence of a specific structural or operational issue; the drop appears to be unexplained based on the provided headlines.",
+        "catalyst_evidence": "Why Is Expand Energy (EXE) Down 5.2% Since Last Earnings Report?",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 100.0,
+          "fcf_yield": 68.1,
+          "ev_ebitda": 100.0,
+          "pb": 99.1,
+          "ps": 92.0,
+          "vs_sector": 93.7,
+          "analyst_upside": 100.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "BCE.TO",
+      "name": "BCE INC.",
+      "exchange": "Toronto",
+      "sector": "Communication Services",
+      "pick_date": "2026-11-30",
+      "pick_price": 30.91,
+      "benchmark": "XIU.TO",
+      "bench_at_pick": 52.15,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 75.5,
+      "signals": {
+        "technical": 71.2,
+        "valuation": 84.8,
+        "quality": 57.1,
+        "catalyst": 90.0,
+        "pullback_pct": 0.11,
+        "rsi": 52,
+        "days_in_decline": 188,
+        "return_20d": 6.84,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 1.2,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 5,
+        "quality_observations": 7,
+        "catalyst_category": "market",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Broad market selloff on the TSX is driving BCE stock down.",
+        "catalyst_evidence": "S&P/TSX Composite Index Falls to More Than Five-Month Low",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 75.7,
+          "fcf_yield": 91.0,
+          "ev_ebitda": 84.5,
+          "pb": 90.5,
+          "ps": 97.7,
+          "vs_sector": 82.0,
+          "analyst_upside": 56.9,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "EQT",
+      "name": "EQT Corporation",
+      "exchange": "NYSE",
+      "sector": "Energy",
+      "pick_date": "2026-11-30",
+      "pick_price": 51.78,
+      "benchmark": "SPY",
+      "bench_at_pick": 731.29,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 75.2,
+      "signals": {
+        "technical": 65.7,
+        "valuation": 80.6,
+        "quality": 71.4,
+        "catalyst": 80.0,
+        "pullback_pct": 0.231,
+        "rsi": 58,
+        "days_in_decline": 172,
+        "return_20d": -6.22,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 15.7,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 0.0
+        },
+        "fscore": 6,
+        "quality_observations": 7,
+        "catalyst_category": "sector",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Weak natural gas prices are putting pressure on EQT\u2019s revenue prospects, leading to a sector\u2011wide sell\u2011off.",
+        "catalyst_evidence": "Gas Prices Are Weak, but EQT (EQT) Made Our List of Dirt-Cheap Stocks for 2027",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 74.1,
+          "fcf_yield": 76.7,
+          "ev_ebitda": 100.0,
+          "pb": 93.1,
+          "ps": 63.6,
+          "vs_sector": 57.0,
+          "analyst_upside": 80.4,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "LEN",
+      "name": "Lennar Corporation",
+      "exchange": "NYSE",
+      "sector": "Consumer Cyclical",
+      "pick_date": "2026-11-30",
+      "pick_price": 85.15,
+      "benchmark": "SPY",
+      "bench_at_pick": 731.29,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 74.0,
+      "signals": {
+        "technical": 83.4,
+        "valuation": 64.8,
+        "quality": 71.4,
+        "catalyst": 80.0,
+        "pullback_pct": 0.346,
+        "rsi": 35,
+        "days_in_decline": 248,
+        "return_20d": -2.06,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 29.5,
+          "maturity": 25.0,
+          "rsi_stability": 13.8,
+          "stabilization": 15.0
+        },
+        "fscore": 6,
+        "quality_observations": 7,
+        "catalyst_category": "sector",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Sector-wide pressure from margin concerns amid weak home sales is driving Lennar\u2019s weakness.",
+        "catalyst_evidence": "3 U.S. Homebuilder Stocks Facing Margin Pressure As New Home Sales Jump",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 45.0,
+          "fcf_yield": 58.0,
+          "ev_ebitda": 34.6,
+          "pb": 100.0,
+          "ps": 100.0,
+          "vs_sector": 81.2,
+          "analyst_upside": 0.0,
           "yield_vs_history": 100.0
         }
       },
