@@ -14,7 +14,6 @@
     "ADSK",
     "AEE",
     "AEP",
-    "AES",
     "AFL",
     "AIG",
     "AIZ",
@@ -390,6 +389,7 @@
     "REGN",
     "RF",
     "RJF",
+    "RKT",
     "RL",
     "RMD",
     "ROK",
@@ -407,6 +407,7 @@
     "SKYD",
     "SLB",
     "SMCI",
+    "SN",
     "SNA",
     "SNDK",
     "SNPS",
@@ -429,7 +430,6 @@
     "T",
     "TDG",
     "TDY",
-    "TECH",
     "TEL",
     "TER",
     "TFC",
@@ -565,5 +565,5 @@
     "WPM.TO",
     "WSP.TO"
   ],
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
 }

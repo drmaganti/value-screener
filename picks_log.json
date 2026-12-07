@@ -8096,13 +8096,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -1.47,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -1.08,
         "1m": null,
         "3m": null,
         "6m": null
@@ -8161,13 +8161,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 8.3,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -1.08,
         "1m": null,
         "3m": null,
         "6m": null
@@ -8226,13 +8226,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 6.17,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -1.08,
         "1m": null,
         "3m": null,
         "6m": null
@@ -8291,13 +8291,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 6.87,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -1.08,
         "1m": null,
         "3m": null,
         "6m": null
@@ -8356,13 +8356,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 2.79,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -1.08,
         "1m": null,
         "3m": null,
         "6m": null
@@ -8420,13 +8420,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 8.48,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -1.08,
         "1m": null,
         "3m": null,
         "6m": null
@@ -8485,13 +8485,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -3.6,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -1.08,
         "1m": null,
         "3m": null,
         "6m": null
@@ -8550,13 +8550,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -0.1,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 1.98,
         "1m": null,
         "3m": null,
         "6m": null
@@ -8615,13 +8615,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -3.77,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -1.08,
         "1m": null,
         "3m": null,
         "6m": null
@@ -8676,6 +8676,649 @@
           "ps": 100.0,
           "vs_sector": 81.2,
           "analyst_upside": 0.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": -5.35,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": -1.08,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "BKR",
+      "name": "Baker Hughes Company",
+      "exchange": "NasdaqGS",
+      "sector": "Energy",
+      "pick_date": "2026-12-07",
+      "pick_price": 49.33,
+      "benchmark": "SPY",
+      "bench_at_pick": 723.3,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 82.9,
+      "signals": {
+        "technical": 92.0,
+        "valuation": 72.0,
+        "quality": 85.7,
+        "catalyst": 90.0,
+        "pullback_pct": 0.284,
+        "rsi": 57,
+        "days_in_decline": 152,
+        "return_20d": 3.53,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 22.0,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 8,
+        "quality_observations": 7,
+        "catalyst_category": "market",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Stagnant rig counts and falling oil prices weigh on BKR.",
+        "catalyst_evidence": "U.S. Oil, Gas Rig Count Still Stuck in the Mud",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 41.6,
+          "fcf_yield": 100.0,
+          "ev_ebitda": 40.8,
+          "pb": 64.3,
+          "ps": 90.0,
+          "vs_sector": 39.2,
+          "analyst_upside": 100.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "RJF",
+      "name": "Raymond James Financial, Inc.",
+      "exchange": "NYSE",
+      "sector": "Financial Services",
+      "pick_date": "2026-12-07",
+      "pick_price": 162.41,
+      "benchmark": "SPY",
+      "bench_at_pick": 723.3,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 78.9,
+      "signals": {
+        "technical": 58.6,
+        "valuation": 69.1,
+        "quality": 100.0,
+        "catalyst": 90.0,
+        "pullback_pct": 0.101,
+        "rsi": 41,
+        "days_in_decline": 81,
+        "return_20d": -0.25,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 0.1,
+          "maturity": 18.5,
+          "rsi_stability": 25.0,
+          "stabilization": 15.0
+        },
+        "fscore": 9,
+        "quality_observations": 6,
+        "catalyst_category": "market",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 400 (provider cooldown); Broad-market weakness.",
+        "catalyst_evidence": "Financial Services Roundup: Market Talk",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 400 (provider cooldown)",
+        "valuation_coverage": 4,
+        "valuation_parts": {
+          "earnings_yield": 62.0,
+          "pb": 65.6,
+          "ps": 86.2,
+          "vs_sector": 65.6,
+          "analyst_upside": 35.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "CHTR",
+      "name": "Charter Communications, Inc.",
+      "exchange": "NasdaqGS",
+      "sector": "Communication Services",
+      "pick_date": "2026-12-07",
+      "pick_price": 151.15,
+      "benchmark": "SPY",
+      "bench_at_pick": 723.3,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 77.4,
+      "signals": {
+        "technical": 100.0,
+        "valuation": 77.0,
+        "quality": 57.1,
+        "catalyst": 80.0,
+        "pullback_pct": 0.391,
+        "rsi": 61,
+        "days_in_decline": 207,
+        "return_20d": 28.01,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 30.0,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 5,
+        "quality_observations": 7,
+        "catalyst_category": "sector",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Subscriber competition is pressuring Charter\u2019s subscriber growth and revenue",
+        "catalyst_evidence": "Charter Communications (CHTR) Closes Cox and Liberty Broadband Acquisition Amid Subscriber Competition",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 59.2,
+          "fcf_yield": 100.0,
+          "ev_ebitda": 100.0,
+          "pb": 85.2,
+          "ps": 100.0,
+          "vs_sector": 84.7,
+          "analyst_upside": 9.6
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "HAL",
+      "name": "Halliburton Company",
+      "exchange": "NYSE",
+      "sector": "Energy",
+      "pick_date": "2026-12-07",
+      "pick_price": 31.94,
+      "benchmark": "SPY",
+      "bench_at_pick": 723.3,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 75.4,
+      "signals": {
+        "technical": 87.6,
+        "valuation": 80.0,
+        "quality": 85.7,
+        "catalyst": 30.0,
+        "pullback_pct": 0.246,
+        "rsi": 47,
+        "days_in_decline": 139,
+        "return_20d": 0.83,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 17.6,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 8,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 400 (provider cooldown); Insufficient news evidence.",
+        "catalyst_evidence": "",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 400 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 63.8,
+          "fcf_yield": 59.9,
+          "ev_ebitda": 90.3,
+          "pb": 65.7,
+          "ps": 97.5,
+          "vs_sector": 62.9,
+          "analyst_upside": 100.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "DVA",
+      "name": "DaVita Inc.",
+      "exchange": "NYSE",
+      "sector": "Healthcare",
+      "pick_date": "2026-12-07",
+      "pick_price": 168.03,
+      "benchmark": "SPY",
+      "bench_at_pick": 723.3,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 74.5,
+      "signals": {
+        "technical": 69.5,
+        "valuation": 89.0,
+        "quality": 85.7,
+        "catalyst": 30.0,
+        "pullback_pct": 0.303,
+        "rsi": 43,
+        "days_in_decline": 91,
+        "return_20d": -12.19,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 24.3,
+          "maturity": 20.2,
+          "rsi_stability": 25.0,
+          "stabilization": 0.0
+        },
+        "fscore": 8,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 400 (provider cooldown); Insufficient news evidence.",
+        "catalyst_evidence": "",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 400 (provider cooldown)",
+        "valuation_coverage": 5,
+        "valuation_parts": {
+          "earnings_yield": 69.5,
+          "fcf_yield": 93.8,
+          "ev_ebitda": 80.4,
+          "ps": 100.0,
+          "vs_sector": 98.2,
+          "analyst_upside": 92.3
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "SU.TO",
+      "name": "SUNCOR ENERGY INC.",
+      "exchange": "Toronto",
+      "sector": "Energy",
+      "pick_date": "2026-12-07",
+      "pick_price": 97.56,
+      "benchmark": "XIU.TO",
+      "bench_at_pick": 53.16,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 74.5,
+      "signals": {
+        "technical": 57.2,
+        "valuation": 85.3,
+        "quality": 100.0,
+        "catalyst": 30.0,
+        "pullback_pct": 0.118,
+        "rsi": 52,
+        "days_in_decline": 30,
+        "return_20d": 3.24,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 2.2,
+          "maturity": 10.0,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 400 (provider cooldown); Insufficient news evidence.",
+        "catalyst_evidence": "",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 400 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 95.1,
+          "fcf_yield": 100.0,
+          "ev_ebitda": 100.0,
+          "pb": 68.2,
+          "ps": 88.8,
+          "vs_sector": 71.8,
+          "analyst_upside": 58.8,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "GL",
+      "name": "Globe Life Inc.",
+      "exchange": "NYSE",
+      "sector": "Financial Services",
+      "pick_date": "2026-12-07",
+      "pick_price": 155.34,
+      "benchmark": "SPY",
+      "bench_at_pick": 723.3,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 74.1,
+      "signals": {
+        "technical": 51.8,
+        "valuation": 84.5,
+        "quality": 85.7,
+        "catalyst": 60.0,
+        "pullback_pct": 0.163,
+        "rsi": 41,
+        "days_in_decline": 85,
+        "return_20d": -1.17,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 7.6,
+          "maturity": 19.2,
+          "rsi_stability": 25.0,
+          "stabilization": 0.0
+        },
+        "fscore": 8,
+        "quality_observations": 7,
+        "catalyst_category": "one_off_operational",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 400 (provider cooldown); Single-quarter reaction.",
+        "catalyst_evidence": "Globe Life (GL) Stock Could Be Undervalued On Its Earnings Strength",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 400 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 94.5,
+          "fcf_yield": 100.0,
+          "ev_ebitda": 78.7,
+          "pb": 80.4,
+          "ps": 87.6,
+          "vs_sector": 80.8,
+          "analyst_upside": 54.2,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "GS",
+      "name": "Goldman Sachs Group, Inc. (The)",
+      "exchange": "NYSE",
+      "sector": "Financial Services",
+      "pick_date": "2026-12-07",
+      "pick_price": 807.93,
+      "benchmark": "SPY",
+      "bench_at_pick": 723.3,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 72.4,
+      "signals": {
+        "technical": 57.6,
+        "valuation": 75.6,
+        "quality": 66.7,
+        "catalyst": 90.0,
+        "pullback_pct": 0.291,
+        "rsi": 34,
+        "days_in_decline": 101,
+        "return_20d": -6.13,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 22.9,
+          "maturity": 21.8,
+          "rsi_stability": 12.8,
+          "stabilization": 0.0
+        },
+        "fscore": 6,
+        "quality_observations": 6,
+        "catalyst_category": "market",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 400 (provider cooldown); Broad-market weakness.",
+        "catalyst_evidence": "Goldman Sachs Flags Major Risk for Stock Market Investors",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 400 (provider cooldown)",
+        "valuation_coverage": 4,
+        "valuation_parts": {
+          "earnings_yield": 80.4,
+          "pb": 70.1,
+          "ps": 67.5,
+          "vs_sector": 58.7,
+          "analyst_upside": 76.8,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "NRG",
+      "name": "NRG Energy, Inc.",
+      "exchange": "NYSE",
+      "sector": "Utilities",
+      "pick_date": "2026-12-07",
+      "pick_price": 95.8,
+      "benchmark": "SPY",
+      "bench_at_pick": 723.3,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 71.7,
+      "signals": {
+        "technical": 100.0,
+        "valuation": 68.1,
+        "quality": 57.1,
+        "catalyst": 60.0,
+        "pullback_pct": 0.473,
+        "rsi": 52,
+        "days_in_decline": 198,
+        "return_20d": 8.51,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 30.0,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 5,
+        "quality_observations": 7,
+        "catalyst_category": "one_off_operational",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 400 (provider cooldown); Single-quarter reaction.",
+        "catalyst_evidence": "NRG Fell 35% Despite Stronger Earnings. What Does Its 2027 Outlook Say?",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 400 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 42.5,
+          "fcf_yield": 69.8,
+          "ev_ebitda": 57.4,
+          "pb": 16.3,
+          "ps": 100.0,
+          "vs_sector": 58.5,
+          "analyst_upside": 100.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "FIS",
+      "name": "Fidelity National Information S",
+      "exchange": "NYSE",
+      "sector": "Technology",
+      "pick_date": "2026-12-07",
+      "pick_price": 26.62,
+      "benchmark": "SPY",
+      "bench_at_pick": 723.3,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 70.9,
+      "signals": {
+        "technical": 72.4,
+        "valuation": 95.2,
+        "quality": 71.4,
+        "catalyst": 30.0,
+        "pullback_pct": 0.593,
+        "rsi": 39,
+        "days_in_decline": 229,
+        "return_20d": -7.34,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 30.0,
+          "maturity": 25.0,
+          "rsi_stability": 17.4,
+          "stabilization": 0.0
+        },
+        "fscore": 6,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 400 (provider cooldown); Insufficient news evidence.",
+        "catalyst_evidence": "",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 400 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 100.0,
+          "fcf_yield": 100.0,
+          "ev_ebitda": 76.6,
+          "pb": 100.0,
+          "ps": 99.1,
+          "vs_sector": 100.0,
+          "analyst_upside": 86.1,
           "yield_vs_history": 100.0
         }
       },
