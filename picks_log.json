@@ -6201,13 +6201,13 @@
       },
       "outcomes": {
         "1w": -3.75,
-        "1m": null,
+        "1m": -1.75,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": 0.63,
-        "1m": null,
+        "1m": -1.43,
         "3m": null,
         "6m": null
       },
@@ -6261,13 +6261,13 @@
       },
       "outcomes": {
         "1w": 4.96,
-        "1m": null,
+        "1m": 11.4,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": 0.63,
-        "1m": null,
+        "1m": -1.43,
         "3m": null,
         "6m": null
       },
@@ -6321,13 +6321,13 @@
       },
       "outcomes": {
         "1w": -2.62,
-        "1m": null,
+        "1m": -0.48,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": 0.63,
-        "1m": null,
+        "1m": -1.43,
         "3m": null,
         "6m": null
       },
@@ -6381,13 +6381,13 @@
       },
       "outcomes": {
         "1w": 1.18,
-        "1m": null,
+        "1m": -10.14,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": 0.63,
-        "1m": null,
+        "1m": -1.43,
         "3m": null,
         "6m": null
       },
@@ -6441,13 +6441,13 @@
       },
       "outcomes": {
         "1w": 4.62,
-        "1m": null,
+        "1m": 6.66,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": 0.63,
-        "1m": null,
+        "1m": -1.43,
         "3m": null,
         "6m": null
       },
@@ -6500,13 +6500,13 @@
       },
       "outcomes": {
         "1w": -19.24,
-        "1m": null,
+        "1m": -27.25,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": 0.63,
-        "1m": null,
+        "1m": -1.43,
         "3m": null,
         "6m": null
       },
@@ -6560,13 +6560,13 @@
       },
       "outcomes": {
         "1w": -1.01,
-        "1m": null,
+        "1m": -1.46,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": 0.63,
-        "1m": null,
+        "1m": -1.43,
         "3m": null,
         "6m": null
       },
@@ -6619,13 +6619,13 @@
       },
       "outcomes": {
         "1w": -2.23,
-        "1m": null,
+        "1m": -8.94,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": 0.63,
-        "1m": null,
+        "1m": -1.43,
         "3m": null,
         "6m": null
       },
@@ -6678,13 +6678,13 @@
       },
       "outcomes": {
         "1w": -0.69,
-        "1m": null,
+        "1m": -4.1,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": 0.63,
-        "1m": null,
+        "1m": -1.43,
         "3m": null,
         "6m": null
       },
@@ -6738,13 +6738,13 @@
       },
       "outcomes": {
         "1w": 4.36,
-        "1m": null,
+        "1m": 4.39,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": 0.32,
-        "1m": null,
+        "1m": -1.1,
         "3m": null,
         "6m": null
       },
@@ -8745,13 +8745,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -8.17,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -3.13,
         "1m": null,
         "3m": null,
         "6m": null
@@ -8808,13 +8808,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -6.57,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -3.13,
         "1m": null,
         "3m": null,
         "6m": null
@@ -8872,13 +8872,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 15.4,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -3.13,
         "1m": null,
         "3m": null,
         "6m": null
@@ -8937,13 +8937,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -15.47,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -3.13,
         "1m": null,
         "3m": null,
         "6m": null
@@ -9000,13 +9000,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -4.27,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -3.13,
         "1m": null,
         "3m": null,
         "6m": null
@@ -9065,13 +9065,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -4.7,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -3.01,
         "1m": null,
         "3m": null,
         "6m": null
@@ -9130,13 +9130,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -7.15,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -3.13,
         "1m": null,
         "3m": null,
         "6m": null
@@ -9193,13 +9193,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -2.9,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -3.13,
         "1m": null,
         "3m": null,
         "6m": null
@@ -9258,13 +9258,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 5.74,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": -3.13,
         "1m": null,
         "3m": null,
         "6m": null
@@ -9319,6 +9319,653 @@
           "ps": 99.1,
           "vs_sector": 100.0,
           "analyst_upside": 86.1,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": -13.71,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": -3.13,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "UHS",
+      "name": "Universal Health Services, Inc.",
+      "exchange": "NYSE",
+      "sector": "Healthcare",
+      "pick_date": "2026-12-14",
+      "pick_price": 176.94,
+      "benchmark": "SPY",
+      "bench_at_pick": 699.96,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 86.2,
+      "signals": {
+        "technical": 75.3,
+        "valuation": 87.3,
+        "quality": 100.0,
+        "catalyst": 80.0,
+        "pullback_pct": 0.245,
+        "rsi": 43,
+        "days_in_decline": 207,
+        "return_20d": -8.73,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 17.3,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 8.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "sector",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 429 (provider cooldown); Sector-wide pressure; fundamentals intact.",
+        "catalyst_evidence": "Which beaten-down healthcare stocks can rebound over the next 6 to 12 months?",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 429 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 100.0,
+          "fcf_yield": 75.8,
+          "ev_ebitda": 100.0,
+          "pb": 91.4,
+          "ps": 100.0,
+          "vs_sector": 100.0,
+          "analyst_upside": 31.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "FSLR",
+      "name": "First Solar, Inc.",
+      "exchange": "NasdaqGS",
+      "sector": "Technology",
+      "pick_date": "2026-12-14",
+      "pick_price": 145.7,
+      "benchmark": "SPY",
+      "bench_at_pick": 699.96,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 78.8,
+      "signals": {
+        "technical": 80.0,
+        "valuation": 84.5,
+        "quality": 100.0,
+        "catalyst": 30.0,
+        "pullback_pct": 0.542,
+        "rsi": 49,
+        "days_in_decline": 134,
+        "return_20d": -14.99,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 30.0,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 0.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 429 (provider cooldown); Insufficient news evidence.",
+        "catalyst_evidence": "",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 429 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 100.0,
+          "fcf_yield": 34.1,
+          "ev_ebitda": 100.0,
+          "pb": 89.0,
+          "ps": 69.7,
+          "vs_sector": 99.0,
+          "analyst_upside": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "CVX",
+      "name": "Chevron Corporation",
+      "exchange": "NYSE",
+      "sector": "Energy",
+      "pick_date": "2026-12-14",
+      "pick_price": 197.07,
+      "benchmark": "SPY",
+      "bench_at_pick": 699.96,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 77.2,
+      "signals": {
+        "technical": 38.2,
+        "valuation": 76.8,
+        "quality": 100.0,
+        "catalyst": 90.0,
+        "pullback_pct": 0.156,
+        "rsi": 35,
+        "days_in_decline": 30,
+        "return_20d": -9.63,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 6.8,
+          "maturity": 10.0,
+          "rsi_stability": 13.5,
+          "stabilization": 8.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "market",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Broad market selloff impacted Chevron stock.",
+        "catalyst_evidence": "What Just Happened To Chevron Stock On Friday?",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 56.0,
+          "fcf_yield": 68.2,
+          "ev_ebitda": 98.7,
+          "pb": 75.5,
+          "ps": 90.1,
+          "vs_sector": 59.2,
+          "analyst_upside": 66.9,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "COP",
+      "name": "ConocoPhillips",
+      "exchange": "NYSE",
+      "sector": "Energy",
+      "pick_date": "2026-12-14",
+      "pick_price": 125.92,
+      "benchmark": "SPY",
+      "bench_at_pick": 699.96,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 76.9,
+      "signals": {
+        "technical": 42.9,
+        "valuation": 77.7,
+        "quality": 100.0,
+        "catalyst": 80.0,
+        "pullback_pct": 0.177,
+        "rsi": 37,
+        "days_in_decline": 30,
+        "return_20d": -10.92,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 9.3,
+          "maturity": 10.0,
+          "rsi_stability": 15.7,
+          "stabilization": 8.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "sector",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Oil prices fell, putting pressure on energy stocks.",
+        "catalyst_evidence": "ConocoPhillips, Exxon Mobil Among Energy Stocks Favored as Oil Momentum Cools, Morgan Stanley Says",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 65.5,
+          "fcf_yield": 81.6,
+          "ev_ebitda": 100.0,
+          "pb": 68.7,
+          "ps": 83.5,
+          "vs_sector": 58.1,
+          "analyst_upside": 64.1,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "CVE.TO",
+      "name": "CENOVUS ENERGY INC.",
+      "exchange": "Toronto",
+      "sector": "Energy",
+      "pick_date": "2026-12-14",
+      "pick_price": 37.1,
+      "benchmark": "XIU.TO",
+      "bench_at_pick": 51.55,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 76.9,
+      "signals": {
+        "technical": 54.2,
+        "valuation": 95.2,
+        "quality": 100.0,
+        "catalyst": 30.0,
+        "pullback_pct": 0.214,
+        "rsi": 42,
+        "days_in_decline": 63,
+        "return_20d": -8.24,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 13.7,
+          "maturity": 15.5,
+          "rsi_stability": 25.0,
+          "stabilization": 0.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 429 (provider cooldown); Insufficient news evidence.",
+        "catalyst_evidence": "",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 429 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 100.0,
+          "fcf_yield": 100.0,
+          "ev_ebitda": 100.0,
+          "pb": 77.4,
+          "ps": 97.1,
+          "vs_sector": 87.3,
+          "analyst_upside": 100.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "CTSH",
+      "name": "Cognizant Technology Solutions ",
+      "exchange": "NasdaqGS",
+      "sector": "Technology",
+      "pick_date": "2026-12-14",
+      "pick_price": 60.43,
+      "benchmark": "SPY",
+      "bench_at_pick": 699.96,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 76.8,
+      "signals": {
+        "technical": 80.4,
+        "valuation": 85.8,
+        "quality": 100.0,
+        "catalyst": 30.0,
+        "pullback_pct": 0.287,
+        "rsi": 56,
+        "days_in_decline": 230,
+        "return_20d": -4.09,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 22.4,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 8.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "No direct evidence of CTSH-specific weakness in the provided headlines.",
+        "catalyst_evidence": "",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 83.3,
+          "fcf_yield": 81.3,
+          "ev_ebitda": 100.0,
+          "pb": 79.0,
+          "ps": 96.6,
+          "vs_sector": 100.0,
+          "analyst_upside": 45.8,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "UAL",
+      "name": "United Airlines Holdings, Inc.",
+      "exchange": "NasdaqGS",
+      "sector": "Industrials",
+      "pick_date": "2026-12-14",
+      "pick_price": 108.79,
+      "benchmark": "SPY",
+      "bench_at_pick": 699.96,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 75.3,
+      "signals": {
+        "technical": 76.8,
+        "valuation": 80.6,
+        "quality": 57.1,
+        "catalyst": 90.0,
+        "pullback_pct": 0.201,
+        "rsi": 50,
+        "days_in_decline": 118,
+        "return_20d": -0.48,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 12.1,
+          "maturity": 24.7,
+          "rsi_stability": 25.0,
+          "stabilization": 15.0
+        },
+        "fscore": 5,
+        "quality_observations": 7,
+        "catalyst_category": "market",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 429 (provider cooldown); Broad-market weakness.",
+        "catalyst_evidence": "What\u2019s Moving Markets Today?",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 429 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 100.0,
+          "fcf_yield": 0.0,
+          "ev_ebitda": 88.8,
+          "pb": 75.2,
+          "ps": 100.0,
+          "vs_sector": 100.0,
+          "analyst_upside": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "DELL",
+      "name": "Dell Technologies Inc.",
+      "exchange": "NYSE",
+      "sector": "Technology",
+      "pick_date": "2026-12-14",
+      "pick_price": 303.83,
+      "benchmark": "SPY",
+      "bench_at_pick": 699.96,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 74.5,
+      "signals": {
+        "technical": 70.2,
+        "valuation": 79.4,
+        "quality": 66.7,
+        "catalyst": 80.0,
+        "pullback_pct": 0.483,
+        "rsi": 43,
+        "days_in_decline": 61,
+        "return_20d": -11.81,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 30.0,
+          "maturity": 15.2,
+          "rsi_stability": 25.0,
+          "stabilization": 0.0
+        },
+        "fscore": 6,
+        "quality_observations": 6,
+        "catalyst_category": "sector",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Data center slowdown is eroding Dell\u2019s revenue prospects, putting pressure on the company\u2019s earnings outlook.",
+        "catalyst_evidence": "Data Center Will Exit the Year as \u201cMore Than Half the Market\u201d, Says Sandisk\u2019s CEO. Somebody\u2019s Losing Share",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 5,
+        "valuation_parts": {
+          "earnings_yield": 71.2,
+          "fcf_yield": 10.2,
+          "ev_ebitda": 75.3,
+          "ps": 99.2,
+          "vs_sector": 100.0,
+          "analyst_upside": 100.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "MKC",
+      "name": "McCormick & Company, Incorporat",
+      "exchange": "NYSE",
+      "sector": "Consumer Defensive",
+      "pick_date": "2026-12-14",
+      "pick_price": 48.62,
+      "benchmark": "SPY",
+      "bench_at_pick": 699.96,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 74.2,
+      "signals": {
+        "technical": 94.2,
+        "valuation": 71.5,
+        "quality": 85.7,
+        "catalyst": 30.0,
+        "pullback_pct": 0.302,
+        "rsi": 54,
+        "days_in_decline": 210,
+        "return_20d": 3.53,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 24.2,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 8,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 429 (provider cooldown); Insufficient news evidence.",
+        "catalyst_evidence": "",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 429 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 100.0,
+          "fcf_yield": 52.6,
+          "ev_ebitda": 42.5,
+          "pb": 78.4,
+          "ps": 90.0,
+          "vs_sector": 75.9,
+          "analyst_upside": 32.6,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "DHI",
+      "name": "D.R. Horton, Inc.",
+      "exchange": "NYSE",
+      "sector": "Consumer Cyclical",
+      "pick_date": "2026-12-14",
+      "pick_price": 139.73,
+      "benchmark": "SPY",
+      "bench_at_pick": 699.96,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 73.9,
+      "signals": {
+        "technical": 57.1,
+        "valuation": 70.3,
+        "quality": 85.7,
+        "catalyst": 80.0,
+        "pullback_pct": 0.159,
+        "rsi": 41,
+        "days_in_decline": 209,
+        "return_20d": -4.0,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 7.1,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 0.0
+        },
+        "fscore": 8,
+        "quality_observations": 7,
+        "catalyst_category": "sector",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Housing sector weakness due to falling home prices and rising mortgage rates is dragging D.R. Horton\u2019s stock.",
+        "catalyst_evidence": "Sector Watch: Cable Stocks Up, Housing Stocks Down",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 57.9,
+          "fcf_yield": 61.0,
+          "ev_ebitda": 58.1,
+          "pb": 84.0,
+          "ps": 98.2,
+          "vs_sector": 85.9,
+          "analyst_upside": 17.7,
           "yield_vs_history": 100.0
         }
       },
