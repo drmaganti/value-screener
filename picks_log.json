@@ -114,7 +114,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 727.1843
+      "corrected_bench_at_pick": 724.8211
     },
     {
       "ticker": "ADP",
@@ -172,7 +172,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 727.1843
+      "corrected_bench_at_pick": 724.8211
     },
     {
       "ticker": "AAPL",
@@ -230,7 +230,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 727.1843
+      "corrected_bench_at_pick": 724.8211
     },
     {
       "ticker": "ABX.TO",
@@ -346,7 +346,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 727.1843
+      "corrected_bench_at_pick": 724.8211
     },
     {
       "ticker": "IBM",
@@ -404,7 +404,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 727.1843
+      "corrected_bench_at_pick": 724.8211
     },
     {
       "ticker": "A",
@@ -462,7 +462,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 727.1843
+      "corrected_bench_at_pick": 724.8211
     },
     {
       "ticker": "AJG",
@@ -520,7 +520,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 727.1843
+      "corrected_bench_at_pick": 724.8211
     },
     {
       "ticker": "NTR.TO",
@@ -636,7 +636,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 739.1645
+      "corrected_bench_at_pick": 736.7625
     },
     {
       "ticker": "GRMN",
@@ -694,7 +694,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 739.1645
+      "corrected_bench_at_pick": 736.7625
     },
     {
       "ticker": "SLB",
@@ -752,7 +752,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 739.1645
+      "corrected_bench_at_pick": 736.7625
     },
     {
       "ticker": "WPM.TO",
@@ -868,7 +868,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 739.1645
+      "corrected_bench_at_pick": 736.7625
     },
     {
       "ticker": "ALLE",
@@ -926,7 +926,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 739.1645
+      "corrected_bench_at_pick": 736.7625
     },
     {
       "ticker": "EMR",
@@ -984,7 +984,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 739.1645
+      "corrected_bench_at_pick": 736.7625
     },
     {
       "ticker": "FANG",
@@ -1042,7 +1042,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 739.1645
+      "corrected_bench_at_pick": 736.7625
     },
     {
       "ticker": "AMP",
@@ -1100,7 +1100,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 739.1645
+      "corrected_bench_at_pick": 736.7625
     },
     {
       "ticker": "CMCSA",
@@ -1158,7 +1158,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 739.1645
+      "corrected_bench_at_pick": 736.7625
     },
     {
       "ticker": "APTV",
@@ -1225,7 +1225,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 739.1645
+      "corrected_bench_at_pick": 736.7625
     },
     {
       "ticker": "AKAM",
@@ -1292,7 +1292,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 739.1645
+      "corrected_bench_at_pick": 736.7625
     },
     {
       "ticker": "BAX",
@@ -1359,7 +1359,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 739.1645
+      "corrected_bench_at_pick": 736.7625
     },
     {
       "ticker": "FSLR",
@@ -1426,7 +1426,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 739.1645
+      "corrected_bench_at_pick": 736.7625
     },
     {
       "ticker": "VICI",
@@ -1494,7 +1494,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 739.1645
+      "corrected_bench_at_pick": 736.7625
     },
     {
       "ticker": "BRO",
@@ -1562,7 +1562,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 739.1645
+      "corrected_bench_at_pick": 736.7625
     },
     {
       "ticker": "BDX",
@@ -1630,7 +1630,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 739.1645
+      "corrected_bench_at_pick": 736.7625
     },
     {
       "ticker": "NWSA",
@@ -1698,7 +1698,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 739.1645
+      "corrected_bench_at_pick": 736.7625
     },
     {
       "ticker": "ALB",
@@ -1765,7 +1765,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 739.1645
+      "corrected_bench_at_pick": 736.7625
     },
     {
       "ticker": "SU.TO",
@@ -1901,7 +1901,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 749.4191
+      "corrected_bench_at_pick": 746.9837
     },
     {
       "ticker": "CF",
@@ -1969,7 +1969,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 749.4191
+      "corrected_bench_at_pick": 746.9837
     },
     {
       "ticker": "COP",
@@ -2037,7 +2037,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 749.4191
+      "corrected_bench_at_pick": 746.9837
     },
     {
       "ticker": "BKR",
@@ -2105,7 +2105,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 749.4191
+      "corrected_bench_at_pick": 746.9837
     },
     {
       "ticker": "EOG",
@@ -2173,7 +2173,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 749.4191
+      "corrected_bench_at_pick": 746.9837
     },
     {
       "ticker": "PTC",
@@ -2240,7 +2240,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 749.4191
+      "corrected_bench_at_pick": 746.9837
     },
     {
       "ticker": "ZTS",
@@ -2308,7 +2308,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 749.4191
+      "corrected_bench_at_pick": 746.9837
     },
     {
       "ticker": "ADBE",
@@ -2375,7 +2375,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 749.4191
+      "corrected_bench_at_pick": 746.9837
     },
     {
       "ticker": "HCA",
@@ -2442,7 +2442,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 749.4191
+      "corrected_bench_at_pick": 746.9837
     },
     {
       "ticker": "DHI",
@@ -2510,7 +2510,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 747.3143
+      "corrected_bench_at_pick": 744.8857
     },
     {
       "ticker": "GIB-A.TO",
@@ -2644,7 +2644,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 747.3143
+      "corrected_bench_at_pick": 744.8857
     },
     {
       "ticker": "GPN",
@@ -2712,7 +2712,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 747.3143
+      "corrected_bench_at_pick": 744.8857
     },
     {
       "ticker": "LOW",
@@ -2779,7 +2779,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 747.3143
+      "corrected_bench_at_pick": 744.8857
     },
     {
       "ticker": "BF-B",
@@ -2847,7 +2847,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 747.3143
+      "corrected_bench_at_pick": 744.8857
     },
     {
       "ticker": "FOX",
@@ -2914,7 +2914,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 740.2518
+      "corrected_bench_at_pick": 737.8463
     },
     {
       "ticker": "LDOS",
@@ -2982,7 +2982,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 740.2518
+      "corrected_bench_at_pick": 737.8463
     },
     {
       "ticker": "DVN",
@@ -3050,7 +3050,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 740.2518
+      "corrected_bench_at_pick": 737.8463
     },
     {
       "ticker": "WYNN",
@@ -3117,7 +3117,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 740.2518
+      "corrected_bench_at_pick": 737.8463
     },
     {
       "ticker": "ACN",
@@ -3185,7 +3185,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 737.2593
+      "corrected_bench_at_pick": 734.8634
     },
     {
       "ticker": "TECK-B.TO",
@@ -3319,7 +3319,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 737.2593
+      "corrected_bench_at_pick": 734.8634
     },
     {
       "ticker": "STZ",
@@ -3387,7 +3387,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 737.2593
+      "corrected_bench_at_pick": 734.8634
     },
     {
       "ticker": "ZBH",
@@ -3455,7 +3455,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 737.2593
+      "corrected_bench_at_pick": 734.8634
     },
     {
       "ticker": "DIS",
@@ -3522,7 +3522,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 737.2593
+      "corrected_bench_at_pick": 734.8634
     },
     {
       "ticker": "CDW",
@@ -3589,7 +3589,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 737.2593
+      "corrected_bench_at_pick": 734.8634
     },
     {
       "ticker": "AMAT",
@@ -3657,7 +3657,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 737.2593
+      "corrected_bench_at_pick": 734.8634
     },
     {
       "ticker": "JKHY",
@@ -3725,7 +3725,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 737.2593
+      "corrected_bench_at_pick": 734.8634
     },
     {
       "ticker": "SNDK",
@@ -3792,7 +3792,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 737.2593
+      "corrected_bench_at_pick": 734.8634
     },
     {
       "ticker": "DECK",
@@ -3859,7 +3859,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 755.7932
+      "corrected_bench_at_pick": 753.3371
     },
     {
       "ticker": "CCL",
@@ -3927,7 +3927,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 755.7932
+      "corrected_bench_at_pick": 753.3371
     },
     {
       "ticker": "LRCX",
@@ -3995,7 +3995,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 755.7932
+      "corrected_bench_at_pick": 753.3371
     },
     {
       "ticker": "ALGN",
@@ -4062,7 +4062,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 755.7932
+      "corrected_bench_at_pick": 753.3371
     },
     {
       "ticker": "MRVL",
@@ -4130,7 +4130,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 755.7932
+      "corrected_bench_at_pick": 753.3371
     },
     {
       "ticker": "CSU.TO",
@@ -4266,7 +4266,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 771.1152
+      "corrected_bench_at_pick": 768.6093
     },
     {
       "ticker": "CRH",
@@ -4334,7 +4334,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 771.1152
+      "corrected_bench_at_pick": 768.6093
     },
     {
       "ticker": "APTV",
@@ -4401,7 +4401,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 771.1152
+      "corrected_bench_at_pick": 768.6093
     },
     {
       "ticker": "CMCSA",
@@ -4469,7 +4469,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 771.1152
+      "corrected_bench_at_pick": 768.6093
     },
     {
       "ticker": "FANG",
@@ -4537,7 +4537,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 771.1152
+      "corrected_bench_at_pick": 768.6093
     },
     {
       "ticker": "ALB",
@@ -4605,7 +4605,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 771.1152
+      "corrected_bench_at_pick": 768.6093
     },
     {
       "ticker": "BKR",
@@ -4673,7 +4673,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 771.1152
+      "corrected_bench_at_pick": 768.6093
     },
     {
       "ticker": "RCI-B.TO",
@@ -4809,7 +4809,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 771.1152
+      "corrected_bench_at_pick": 768.6093
     },
     {
       "ticker": "LEN",
@@ -4877,7 +4877,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 771.1152
+      "corrected_bench_at_pick": 768.6093
     },
     {
       "ticker": "ACGL",
@@ -4944,7 +4944,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 770.756
+      "corrected_bench_at_pick": 768.2513
     },
     {
       "ticker": "BRO",
@@ -5012,7 +5012,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 770.756
+      "corrected_bench_at_pick": 768.2513
     },
     {
       "ticker": "ABX.TO",
@@ -5148,7 +5148,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 770.756
+      "corrected_bench_at_pick": 768.2513
     },
     {
       "ticker": "ROP",
@@ -5216,7 +5216,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 770.756
+      "corrected_bench_at_pick": 768.2513
     },
     {
       "ticker": "TRV",
@@ -5284,7 +5284,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 770.756
+      "corrected_bench_at_pick": 768.2513
     },
     {
       "ticker": "NTR.TO",
@@ -5419,7 +5419,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 770.756
+      "corrected_bench_at_pick": 768.2513
     },
     {
       "ticker": "BR",
@@ -5487,7 +5487,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 770.756
+      "corrected_bench_at_pick": 768.2513
     },
     {
       "ticker": "AIG",
@@ -5555,7 +5555,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 770.756
+      "corrected_bench_at_pick": 768.2513
     },
     {
       "ticker": "DECK",
@@ -6802,13 +6802,13 @@
       },
       "outcomes": {
         "1w": -0.97,
-        "1m": null,
+        "1m": -14.34,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": -4.25,
-        "1m": null,
+        "1m": -8.02,
         "3m": null,
         "6m": null
       },
@@ -6867,13 +6867,13 @@
       },
       "outcomes": {
         "1w": -0.96,
-        "1m": null,
+        "1m": -9.5,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": -4.25,
-        "1m": null,
+        "1m": -8.02,
         "3m": null,
         "6m": null
       },
@@ -6932,13 +6932,13 @@
       },
       "outcomes": {
         "1w": -11.34,
-        "1m": null,
+        "1m": -11.68,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": -5.96,
-        "1m": null,
+        "1m": -6.12,
         "3m": null,
         "6m": null
       },
@@ -6997,13 +6997,13 @@
       },
       "outcomes": {
         "1w": -0.7,
-        "1m": null,
+        "1m": 10.7,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": -5.96,
-        "1m": null,
+        "1m": -6.12,
         "3m": null,
         "6m": null
       },
@@ -7061,13 +7061,13 @@
       },
       "outcomes": {
         "1w": -6.08,
-        "1m": null,
+        "1m": -14.99,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": -4.25,
-        "1m": null,
+        "1m": -8.02,
         "3m": null,
         "6m": null
       },
@@ -7125,13 +7125,13 @@
       },
       "outcomes": {
         "1w": -89.54,
-        "1m": null,
+        "1m": -89.6,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": -4.25,
-        "1m": null,
+        "1m": -8.02,
         "3m": null,
         "6m": null
       },
@@ -7190,13 +7190,13 @@
       },
       "outcomes": {
         "1w": -9.07,
-        "1m": null,
+        "1m": 3.02,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": -4.25,
-        "1m": null,
+        "1m": -8.02,
         "3m": null,
         "6m": null
       },
@@ -7255,13 +7255,13 @@
       },
       "outcomes": {
         "1w": -10.3,
-        "1m": null,
+        "1m": -17.72,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": -4.25,
-        "1m": null,
+        "1m": -8.02,
         "3m": null,
         "6m": null
       },
@@ -7320,13 +7320,13 @@
       },
       "outcomes": {
         "1w": -0.22,
-        "1m": null,
+        "1m": -2.93,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": -4.25,
-        "1m": null,
+        "1m": -8.02,
         "3m": null,
         "6m": null
       },
@@ -7385,13 +7385,13 @@
       },
       "outcomes": {
         "1w": -7.3,
-        "1m": null,
+        "1m": -15.72,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": -4.25,
-        "1m": null,
+        "1m": -8.02,
         "3m": null,
         "6m": null
       },
@@ -9966,6 +9966,655 @@
           "ps": 98.2,
           "vs_sector": 85.9,
           "analyst_upside": 17.7,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "K.TO",
+      "name": "KINROSS GOLD CORP.",
+      "exchange": "Toronto",
+      "sector": "Basic Materials",
+      "pick_date": "2026-12-21",
+      "pick_price": 26.57,
+      "benchmark": "XIU.TO",
+      "bench_at_pick": 52.0,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 83.2,
+      "signals": {
+        "technical": 100.0,
+        "valuation": 85.7,
+        "quality": 100.0,
+        "catalyst": 30.0,
+        "pullback_pct": 0.485,
+        "rsi": 41,
+        "days_in_decline": 227,
+        "return_20d": 7.09,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 30.0,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 429 (provider cooldown); Insufficient news evidence.",
+        "catalyst_evidence": "",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 429 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 100.0,
+          "fcf_yield": 84.4,
+          "ev_ebitda": 100.0,
+          "pb": 69.1,
+          "ps": 61.6,
+          "vs_sector": 70.1,
+          "analyst_upside": 100.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "CRH",
+      "name": "CRH PLC",
+      "exchange": "NYSE",
+      "sector": "Basic Materials",
+      "pick_date": "2026-12-21",
+      "pick_price": 85.83,
+      "benchmark": "SPY",
+      "bench_at_pick": 727.39,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 80.8,
+      "signals": {
+        "technical": 62.9,
+        "valuation": 72.4,
+        "quality": 100.0,
+        "catalyst": 90.0,
+        "pullback_pct": 0.337,
+        "rsi": 30,
+        "days_in_decline": 237,
+        "return_20d": -5.2,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 28.4,
+          "maturity": 25.0,
+          "rsi_stability": 9.5,
+          "stabilization": 0.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "market",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Fed rate hikes triggered a broader sell\u2011off in construction materials stocks, weighing on CRH.",
+        "catalyst_evidence": "What's Happening With CRH Stock As The Fed Hikes?",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 45.5,
+          "fcf_yield": 28.4,
+          "ev_ebitda": 70.5,
+          "pb": 67.9,
+          "ps": 93.3,
+          "vs_sector": 73.6,
+          "analyst_upside": 100.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "exchange": "NasdaqGS",
+      "sector": "Technology",
+      "pick_date": "2026-12-21",
+      "pick_price": 806.37,
+      "benchmark": "SPY",
+      "bench_at_pick": 727.39,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 78.7,
+      "signals": {
+        "technical": 98.2,
+        "valuation": 71.7,
+        "quality": 100.0,
+        "catalyst": 30.0,
+        "pullback_pct": 0.335,
+        "rsi": 61,
+        "days_in_decline": 123,
+        "return_20d": 16.79,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 28.2,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 429 (provider cooldown); Insufficient news evidence.",
+        "catalyst_evidence": "",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 429 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 100.0,
+          "fcf_yield": 45.6,
+          "ev_ebitda": 100.0,
+          "pb": 0.8,
+          "ps": 43.2,
+          "vs_sector": 84.3,
+          "analyst_upside": 100.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "CF",
+      "name": "CF Industries Holdings, Inc.",
+      "exchange": "NYSE",
+      "sector": "Basic Materials",
+      "pick_date": "2026-12-21",
+      "pick_price": 108.95,
+      "benchmark": "SPY",
+      "bench_at_pick": 727.39,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 78.6,
+      "signals": {
+        "technical": 41.6,
+        "valuation": 84.4,
+        "quality": 100.0,
+        "catalyst": 80.0,
+        "pullback_pct": 0.214,
+        "rsi": 31,
+        "days_in_decline": 75,
+        "return_20d": -5.88,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 13.7,
+          "maturity": 17.5,
+          "rsi_stability": 10.4,
+          "stabilization": 0.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "sector",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Sector rotation pressure on fertilizer stocks is driving CF\u2019s weakness.",
+        "catalyst_evidence": "CF Industries Has Fallen 12% in a Month. These 3 Fertilizer Dividend Stocks Stand Out for 2027",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 100.0,
+          "fcf_yield": 100.0,
+          "ev_ebitda": 100.0,
+          "pb": 54.3,
+          "ps": 85.6,
+          "vs_sector": 78.6,
+          "analyst_upside": 56.9,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "ACN",
+      "name": "Accenture plc",
+      "exchange": "NYSE",
+      "sector": "Technology",
+      "pick_date": "2026-12-21",
+      "pick_price": 222.15,
+      "benchmark": "SPY",
+      "bench_at_pick": 727.39,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 78.1,
+      "signals": {
+        "technical": 83.0,
+        "valuation": 65.0,
+        "quality": 100.0,
+        "catalyst": 60.0,
+        "pullback_pct": 0.208,
+        "rsi": 42,
+        "days_in_decline": 234,
+        "return_20d": 1.63,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 13.0,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "one_off_operational",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Earnings miss led to a slide in the stock price.",
+        "catalyst_evidence": "Accenture Stock Slides After Earnings, But Cash Flow Remains a Bright Spot",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 47.7,
+          "fcf_yield": 75.0,
+          "ev_ebitda": 63.5,
+          "pb": 20.2,
+          "ps": 89.3,
+          "vs_sector": 94.8,
+          "analyst_upside": 29.1,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk Corporation",
+      "exchange": "NasdaqGS",
+      "sector": "Technology",
+      "pick_date": "2026-12-21",
+      "pick_price": 92.32,
+      "benchmark": "SPY",
+      "bench_at_pick": 727.39,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 77.0,
+      "signals": {
+        "technical": 80.0,
+        "valuation": 78.5,
+        "quality": 100.0,
+        "catalyst": 30.0,
+        "pullback_pct": 0.684,
+        "rsi": 52,
+        "days_in_decline": 123,
+        "return_20d": -2.2,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 30.0,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 0.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 429 (provider cooldown); Insufficient news evidence.",
+        "catalyst_evidence": "",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 429 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 100.0,
+          "fcf_yield": 100.0,
+          "ev_ebitda": 100.0,
+          "pb": 0.0,
+          "ps": 62.5,
+          "vs_sector": 87.0,
+          "analyst_upside": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "LHX",
+      "name": "L3Harris Technologies, Inc.",
+      "exchange": "NYSE",
+      "sector": "Industrials",
+      "pick_date": "2026-12-21",
+      "pick_price": 264.01,
+      "benchmark": "SPY",
+      "bench_at_pick": 727.39,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 76.8,
+      "signals": {
+        "technical": 92.9,
+        "valuation": 63.0,
+        "quality": 71.4,
+        "catalyst": 90.0,
+        "pullback_pct": 0.291,
+        "rsi": 47,
+        "days_in_decline": 203,
+        "return_20d": 3.39,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 22.9,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 6,
+        "quality_observations": 7,
+        "catalyst_category": "market",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 429 (provider cooldown); Broad-market weakness.",
+        "catalyst_evidence": "If a Bear Market Comes, These Defense Dividend Stocks Are the Safe Place to Be",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 429 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 16.6,
+          "fcf_yield": 71.2,
+          "ev_ebitda": 22.9,
+          "pb": 64.3,
+          "ps": 84.2,
+          "vs_sector": 79.1,
+          "analyst_upside": 65.4,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "CI",
+      "name": "The Cigna Group",
+      "exchange": "NYSE",
+      "sector": "Healthcare",
+      "pick_date": "2026-12-21",
+      "pick_price": 254.72,
+      "benchmark": "SPY",
+      "bench_at_pick": 727.39,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 75.1,
+      "signals": {
+        "technical": 35.1,
+        "valuation": 95.9,
+        "quality": 71.4,
+        "catalyst": 90.0,
+        "pullback_pct": 0.189,
+        "rsi": 34,
+        "days_in_decline": 40,
+        "return_20d": -6.17,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 10.7,
+          "maturity": 11.7,
+          "rsi_stability": 12.7,
+          "stabilization": 0.0
+        },
+        "fscore": 6,
+        "quality_observations": 7,
+        "catalyst_category": "market",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "The stock\u2019s decline appears to be driven by a broader market selloff rather than company\u2011specific issues.",
+        "catalyst_evidence": "UnitedHealth Is Down 17% in a Month but These 3 Health Insurers Keep Raising Their Dividends",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 84.8,
+          "fcf_yield": 100.0,
+          "ev_ebitda": 98.2,
+          "pb": 86.3,
+          "ps": 100.0,
+          "vs_sector": 100.0,
+          "analyst_upside": 98.2,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "OXY",
+      "name": "Occidental Petroleum Corporatio",
+      "exchange": "NYSE",
+      "sector": "Energy",
+      "pick_date": "2026-12-21",
+      "pick_price": 50.14,
+      "benchmark": "SPY",
+      "bench_at_pick": 727.39,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 74.9,
+      "signals": {
+        "technical": 49.3,
+        "valuation": 91.7,
+        "quality": 100.0,
+        "catalyst": 30.0,
+        "pullback_pct": 0.232,
+        "rsi": 29,
+        "days_in_decline": 183,
+        "return_20d": -6.34,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 15.9,
+          "maturity": 25.0,
+          "rsi_stability": 8.4,
+          "stabilization": 0.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 429 (provider cooldown); Insufficient news evidence.",
+        "catalyst_evidence": "",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 429 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 85.1,
+          "fcf_yield": 100.0,
+          "ev_ebitda": 100.0,
+          "pb": 89.1,
+          "ps": 85.6,
+          "vs_sector": 73.6,
+          "analyst_upside": 100.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "CMI",
+      "name": "Cummins Inc.",
+      "exchange": "NYSE",
+      "sector": "Industrials",
+      "pick_date": "2026-12-21",
+      "pick_price": 433.24,
+      "benchmark": "SPY",
+      "bench_at_pick": 727.39,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 74.5,
+      "signals": {
+        "technical": 100.0,
+        "valuation": 61.9,
+        "quality": 85.7,
+        "catalyst": 60.0,
+        "pullback_pct": 0.399,
+        "rsi": 49,
+        "days_in_decline": 123,
+        "return_20d": 3.4,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 30.0,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 8,
+        "quality_observations": 7,
+        "catalyst_category": "one_off_operational",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Earnings miss caused a short-term dip in the stock price",
+        "catalyst_evidence": "Cummins (CMI) Slipped on Earnings Miss Despite Raised Full-Year Guidance",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 35.8,
+          "fcf_yield": 27.8,
+          "ev_ebitda": 44.4,
+          "pb": 13.6,
+          "ps": 90.6,
+          "vs_sector": 82.9,
+          "analyst_upside": 100.0,
           "yield_vs_history": 100.0
         }
       },
