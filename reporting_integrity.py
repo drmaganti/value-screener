@@ -108,6 +108,10 @@ def backfill_legacy_exact_horizons(provider, log, today):
     use the first close on/after the exact target date.
     """
     snapshot_legacy_outcomes(log)
+    if hasattr(provider, "outcome_history"):
+        from outcome_audit import reconcile
+        records = [r for r in log["picks"] if strategy_bucket(r) != V2_LABEL]
+        return reconcile(provider, records, today, core.HORIZONS, legacy=True)["filled"]
     filled = 0
     benchmark_entry_cache = {}
     benchmark_target_cache = {}

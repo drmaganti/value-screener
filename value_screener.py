@@ -200,6 +200,21 @@ class YFinanceProvider:
         hist = self._t(ticker).history(period="1y")
         return PriceHistory(ticker, [float(x) for x in hist["Close"].values])
 
+    def outcome_history(self, ticker, start, end):
+        # A single vintage for both ends. Yahoo Close is split-adjusted;
+        # auto_adjust=True would also fold dividends into a price-only return.
+        return self._t(ticker).history(start=start.isoformat(), end=end.isoformat(),
+                                       auto_adjust=False, actions=True, timeout=10)
+
+    def last_reported(self, ticker, today):
+        try:
+            rows = self._t(ticker).get_earnings_dates(limit=8)
+            return max((stamp.date() for stamp, value in rows["Reported EPS"].items()
+                        if stamp.date() < today and value is not None
+                        and math.isfinite(float(value))), default=None)
+        except Exception:
+            return None
+
     def last_price(self, ticker):
         try:
             h = self._t(ticker).history(period="5d")
@@ -213,6 +228,8 @@ class YFinanceProvider:
             ed = cal.get("Earnings Date") if isinstance(cal, dict) else None
             if ed:
                 d = ed[0] if isinstance(ed, (list, tuple)) else ed
+                if isinstance(d, datetime):
+                    return d.date()
                 return d if isinstance(d, date) else None
         except Exception:
             pass
@@ -829,7 +846,8 @@ class GroqAnalyst:
 # SCORING + GATES
 # ════════════════════════════════════════════════════════════════════════════
 
-def evaluate(c, news, sector_medians=None):
+def evaluate(c, news, sector_medians=None, today=None, *, legacy_blackout=True):
+    today = today or date.today()
     c.val = compute_valuation(c.fund, sector_medians)
     c.qual = compute_quality(c.fund)
     sent = score_sentiment(news)
@@ -840,8 +858,10 @@ def evaluate(c, news, sector_medians=None):
         c.vetoed_for = f"quality floor: F-score {c.qual.fscore}/9"
     elif c.fund.market_cap_b < THRESHOLDS["min_market_cap_b"]:
         c.vetoed_for = f"below blue-chip cap (${c.fund.market_cap_b:.0f}B)"
-    elif c.fund.next_earnings and (c.fund.next_earnings - date.today()).days <= THRESHOLDS["earnings_blackout"]:
-        c.vetoed_for = f"earnings in {(c.fund.next_earnings - date.today()).days}d"
+    elif c.fund.next_earnings:
+        days = (c.fund.next_earnings - today).days
+        if (legacy_blackout or days >= 0) and days <= THRESHOLDS["earnings_blackout"]:
+            c.vetoed_for = f"earnings in {days}d"
     if c.vetoed_for:
         return c
     c.composite = round(WEIGHTS["technical"] * c.tech.score + WEIGHTS["valuation"] * c.val.score +
@@ -1041,6 +1061,9 @@ def record_picks(log, picks, bench_price, today):
 def update_outcomes(provider, log, today):
     """Fill in return slots for picks whose horizons have matured. Each return is
     measured vs the pick price, alongside SPY over the same window for context."""
+    if hasattr(provider, "outcome_history"):
+        from outcome_audit import reconcile
+        return reconcile(provider, log["picks"], today, HORIZONS)["filled"]
     bench_now = provider.last_price(BENCHMARK)
     filled = 0
     for r in log["picks"]:

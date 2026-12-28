@@ -1,5 +1,6 @@
 """V2 weekly email with strategy-separated, benchmark-correct reporting."""
 from __future__ import annotations
+from html import escape
 
 import email_report as base
 import reporting_integrity as integrity
@@ -79,6 +80,11 @@ def build(today, featured, qualifiers, all_picks, stats_by_strategy):
     parts.append(f'<tr><td style="padding:0 24px 10px;">{_strategy_card("v2", v2_stats)}{_strategy_card("v1", v1_stats)}'
                  f'<p style="font-size:12px;line-height:1.5;color:{base.MUTE};margin:10px 0 0;">V1 figures use corrected exact-horizon returns and an appropriate benchmark (SPY for US, XIU.TO for TSX). Original emailed V1 outcome values remain preserved in the repository for audit. Pre-V1 legacy picks are excluded from the V1-vs-V2 comparison.</p></td></tr>')
 
+    if stats_by_strategy.get("trials"):
+        parts.append(f'<tr><td style="padding:12px 24px;font-size:13px;"><b>Shadow tests</b>'
+                     f'<div style="line-height:1.6;">'
+                     + escape(stats_by_strategy["trials"]).replace("\n", "<br>")
+                     + '</div></td></tr>')
     if historic:
         body = "".join(_record_row(r) for r in historic)
         parts.append(f"""
@@ -143,6 +149,8 @@ def _plain_text(today, featured, others, historic, stats_by_strategy):
             lines.append(f"   {title}: no 1-month picks with valid benchmark data yet.")
     lines.append("   V1 uses corrected exact-horizon returns; pre-V1 legacy is excluded from V1-vs-V2 comparison.")
 
+    if stats_by_strategy.get("trials"):
+        lines += ["", "SHADOW TESTS", stats_by_strategy["trials"], ""]
     fmt = lambda x: f"{x:+.1f}%" if x is not None else "--"
     for r in historic:
         outcomes, _ = integrity.outcome_maps_for_reporting(r)
