@@ -105,3 +105,56 @@ non-official and do not persist picks or send the production email.
 
 The news provider and classifier are shared with V1, so these evidence and
 retrieval corrections also apply to its daily/shadow classifications.
+
+## Paired research (prospective, not production filters)
+
+The weekly runner freezes up to ten ranks per arm in candidate_log.json,
+under trial_v1 (experiment schema version 1). All arms see the same scan,
+open-bet exclusions, price data, fundamentals, news and catalyst verdicts.
+Nothing here changes live picks, factor weights, or valuation requirements.
+
+- V1 and V2 controls retain their respective gates and 60/62 cutoffs. The
+  research V1 control, unlike the preserved legacy v1_shadow fields, ignores
+  stale negative days until earnings. Both still veto upcoming earnings in
+  0–3 days. Common arms rank only names qualifying for both controls.
+- Test whether immediate post-report volatility hurts results: separately
+  exclude days 1–7, 1–14 and 1–30 (calendar days, inclusive) for each control.
+  The latest earlier finite Reported EPS observation from yfinance is used;
+  forecasts and same-day reports are not assumed known before the open.
+  One additional history lookup per eligible candidate, shared by all arms.
+  Failures or missing dates pass through all windows and lower reported
+  coverage. No historical guesses from calendar forecasts or veto messages.
+- Separately test whether V2 waits too long for a recovery by halving only its
+  stabilization points (up to 2 composite points removed). No analogous V1
+  bonus exists. Preserve the 62 floor and rerank before observing returns.
+
+The weekly digest uses only official, matched dates represented in all arms,
+SPY for US and XIU.TO for Toronto, excluding invalid return pairs without
+substituting lower-ranked names. Win means strictly positive excess. Counts
+are pick observations, not independent bets. The small-sample flag (<12
+dates or <100 observations in any arm) is a caution, not a confidence test.
+Do not promote a variant based on these exploratory results alone.
+
+## Price audit
+
+For pre-open screens, the reference session is the last close strictly before
+the screen date. The exit is the first completed close on/after the target,
+within eight calendar days. Fetch both together with actions and auto_adjust
+disabled (split-adjusted Close, not dividend-adjusted Adj Close). Validate
+the recorded price against that entry and *all* later splits in the series,
+including reverse splits and actions after the target. Use the recorded price
+divided by that cumulative factor, never re-adjust the exit. Unknown or
+inconsistent quotes remain pending for retry. No new data provider or key.
+
+The first live pass audits historical stock and benchmark legs across the
+pick and candidate logs, reusing symbol windows per run. checked_horizons
+avoids rechecking completed legs. Preserve finite non-split history and
+original signals; split_audit stores original values, dates, prices and
+actions. V1 historical reporting still uses its separate corrected maps.
+New price-only observations use the same pre-open convention for benchmarks.
+
+Initial repair: SNDK traded 8:1 adjusted on 2026-11-20. Seven candidate
+returns and the two corresponding Nov 16 pick returns used incompatible
+price bases. Repriced against dated closes, not rounded historical returns.
+Sources: [issuer filing](https://investor.sandisk.com/static-files/91c17135-5e20-4671-820e-736c80b4765c)
+and [price history](https://stockanalysis.com/stocks/sndk/history/).

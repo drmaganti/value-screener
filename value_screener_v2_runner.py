@@ -6,6 +6,7 @@ from datetime import date
 
 import email_report_v2
 import reporting_integrity as integrity
+import shadow_trials
 import value_screener as core
 import value_screener_v2 as v2
 
@@ -33,7 +34,9 @@ def main():
 
     log = core.load_log()
     integrity.snapshot_legacy_outcomes(log)
-    repaired = diagnostics.run("pick_outcomes", v2.update_outcomes_v2, provider, log, today)
+    # V1 owns separate corrected maps. Keep its original records read-only.
+    live = {"picks": [r for r in log["picks"] if integrity.strategy_bucket(r) == "v2"]}
+    repaired = diagnostics.run("pick_outcomes", v2.update_outcomes_v2, provider, live, today)
     corrected = diagnostics.run("legacy_backfill", integrity.backfill_legacy_exact_horizons, provider, log, today)
     print(f"  updated/repaired {repaired} standard outcome slots")
     print(f"  backfilled {corrected} corrected legacy outcome slots")
@@ -70,7 +73,8 @@ def main():
         pick_start = len(log.get("picks", []))
         candidate_start = len(candidate_log.get("candidates", []))
         v2.record_picks_v2(log, qualifiers, provider, today)
-        v2.record_candidate_observations(
+        diagnostics.run(
+            "candidate_trials", v2.record_candidate_observations,
             provider, candidate_log, all_candidates, qualifiers, today
         )
         _mark_new_records(log["picks"], pick_start)
@@ -83,6 +87,8 @@ def main():
         print("  manual/test run: official pick, candidate, and cache logs are not persisted")
 
     stats = diagnostics.run("performance_summary", integrity.performance_by_strategy, log)
+    stats["trials"] = shadow_trials.report(candidate_log)
+    print(stats["trials"])
     html, text = diagnostics.run(
         "report", email_report_v2.build, today, featured, qualifiers, log.get("picks", []), stats
     )

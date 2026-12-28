@@ -307,6 +307,9 @@ def _needs_outcome(value):
 
 def update_outcomes_v2(provider, log, today):
     """Fill each due horizon at its own target date; repair invalid NaNs."""
+    if hasattr(provider, "outcome_history"):
+        from outcome_audit import reconcile
+        return reconcile(provider, log["picks"], today, core.HORIZONS)["filled"]
     filled = 0
     for r in log.get("picks", []):
         pick_date = date.fromisoformat(r["pick_date"])
@@ -462,7 +465,9 @@ def update_candidate_outcomes(provider, log, today):
 
 
 def record_candidate_observations(provider, log, candidates, qualifiers, today):
-    """Log all post-pullback candidates, including hard rejects and near-misses."""
+    """Log all post-pullback candidates, including rejects and near-misses."""
+    import shadow_trials
+    shadow_trials.assign(provider, candidates, today)
     selected = {c.fund.ticker for c in qualifiers}
     benchmark_prices = {}
 
@@ -501,6 +506,7 @@ def record_candidate_observations(provider, log, candidates, qualifiers, today):
                 "v1_shadow_qualified": getattr(c, "v1_shadow_qualified", False),
                 "v1_shadow_composite": getattr(c, "v1_shadow_composite", 0.0),
                 "v1_shadow_vetoed_for": getattr(c, "v1_shadow_vetoed_for", None),
+                **({"trial_v1": c.trial} if hasattr(c, "trial") else {}),
                 "signals": _signals_for_log(c),
                 "outcomes": {k: None for k in core.HORIZONS},
                 "outcomes_bench": {k: None for k in core.HORIZONS},
@@ -555,13 +561,22 @@ def run_screen_v2(
 
         shadow = core.Candidate(fund=c.fund, tech=c.v1_tech)
         shadow.cat = copy.deepcopy(c.cat)
-        shadow = core.evaluate(shadow, news, sector_medians)
+        shadow = core.evaluate(shadow, news, sector_medians, today=today)
         c.v1_shadow_composite = shadow.composite
         c.v1_shadow_vetoed_for = shadow.vetoed_for
         c.v1_shadow_qualified = bool(
             not shadow.vetoed_for
             and shadow.composite >= core.THRESHOLDS["min_composite"]
         )
+
+        # Preserve the original V1 control; the new paired experiment must not
+        # pre-exclude every past calendar date before testing different windows.
+        if c.fund.next_earnings and c.fund.next_earnings < today:
+            shadow = core.evaluate(
+                core.Candidate(fund=c.fund, tech=c.v1_tech, cat=copy.deepcopy(c.cat)),
+                news, sector_medians, today=today, legacy_blackout=False,
+            )
+        c.paired_v1 = shadow.composite if not shadow.vetoed_for else None
 
         (rejected if c.vetoed_for else scored).append(c)
 

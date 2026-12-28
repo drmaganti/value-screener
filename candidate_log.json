@@ -14251,7 +14251,7 @@
       "outcomes": {
         "1w": -10.81,
         "1m": -2.73,
-        "3m": -94.83,
+        "3m": -58.24,
         "6m": null
       },
       "outcomes_bench": {
@@ -14261,7 +14261,28 @@
         "6m": null
       },
       "official": true,
-      "run_type": "scheduled"
+      "run_type": "scheduled",
+      "split_audit": {
+        "outcomes": {
+          "3m": {
+            "previous": -94.83,
+            "symbol": "SNDK",
+            "entry": "2026-09-04",
+            "exit": "2026-12-07",
+            "entry_close": 217.5,
+            "entry_basis": 217.5,
+            "exit_close": 90.83,
+            "splits": {
+              "2026-11-20": 8
+            }
+          }
+        }
+      },
+      "checked_horizons": {
+        "outcomes": [
+          "3m"
+        ]
+      }
     },
     {
       "ticker": "SNPS",
@@ -58397,7 +58418,7 @@
       },
       "outcomes": {
         "1w": -13.16,
-        "1m": -92.53,
+        "1m": -52.43,
         "3m": null,
         "6m": null
       },
@@ -58408,7 +58429,28 @@
         "6m": null
       },
       "official": true,
-      "run_type": "scheduled"
+      "run_type": "scheduled",
+      "split_audit": {
+        "outcomes": {
+          "1m": {
+            "previous": -92.53,
+            "symbol": "SNDK",
+            "entry": "2026-10-23",
+            "exit": "2026-11-25",
+            "entry_close": 154.75,
+            "entry_basis": 154.75375,
+            "exit_close": 73.61,
+            "splits": {
+              "2026-11-20": 8
+            }
+          }
+        }
+      },
+      "checked_horizons": {
+        "outcomes": [
+          "1m"
+        ]
+      }
     },
     {
       "ticker": "SNPS",
@@ -78099,7 +78141,7 @@
       },
       "outcomes": {
         "1w": -22.97,
-        "1m": -92.17,
+        "1m": -37.39,
         "3m": null,
         "6m": null
       },
@@ -78110,7 +78152,28 @@
         "6m": null
       },
       "official": true,
-      "run_type": "scheduled"
+      "run_type": "scheduled",
+      "split_audit": {
+        "outcomes": {
+          "1m": {
+            "previous": -92.17,
+            "symbol": "SNDK",
+            "entry": "2026-10-30",
+            "exit": "2026-12-02",
+            "entry_close": 143.86,
+            "entry_basis": 143.86125,
+            "exit_close": 90.07,
+            "splits": {
+              "2026-11-20": 8
+            }
+          }
+        }
+      },
+      "checked_horizons": {
+        "outcomes": [
+          "1m"
+        ]
+      }
     },
     {
       "ticker": "SNPS",
@@ -98999,8 +99062,8 @@
         }
       },
       "outcomes": {
-        "1w": -87.89,
-        "1m": -88.81,
+        "1w": -3.11,
+        "1m": -10.5,
         "3m": null,
         "6m": null
       },
@@ -99011,7 +99074,41 @@
         "6m": null
       },
       "official": true,
-      "run_type": "scheduled"
+      "run_type": "scheduled",
+      "split_audit": {
+        "outcomes": {
+          "1w": {
+            "previous": -87.89,
+            "symbol": "SNDK",
+            "entry": "2026-11-06",
+            "exit": "2026-11-16",
+            "entry_close": 104.38,
+            "entry_basis": 104.3825,
+            "exit_close": 101.14,
+            "splits": {
+              "2026-11-20": 8
+            }
+          },
+          "1m": {
+            "previous": -88.81,
+            "symbol": "SNDK",
+            "entry": "2026-11-06",
+            "exit": "2026-12-09",
+            "entry_close": 104.38,
+            "entry_basis": 104.3825,
+            "exit_close": 93.42,
+            "splits": {
+              "2026-11-20": 8
+            }
+          }
+        }
+      },
+      "checked_horizons": {
+        "outcomes": [
+          "1w",
+          "1m"
+        ]
+      }
     },
     {
       "ticker": "LHX",
@@ -116480,8 +116577,8 @@
         }
       },
       "outcomes": {
-        "1w": -89.54,
-        "1m": -89.6,
+        "1w": -20.72,
+        "1m": -16.83,
         "3m": null,
         "6m": null
       },
@@ -116492,7 +116589,41 @@
         "6m": null
       },
       "official": true,
-      "run_type": "scheduled"
+      "run_type": "scheduled",
+      "split_audit": {
+        "outcomes": {
+          "1w": {
+            "previous": -89.54,
+            "symbol": "SNDK",
+            "entry": "2026-11-13",
+            "exit": "2026-11-23",
+            "entry_close": 110.63,
+            "entry_basis": 110.62625,
+            "exit_close": 87.71,
+            "splits": {
+              "2026-11-20": 8
+            }
+          },
+          "1m": {
+            "previous": -89.6,
+            "symbol": "SNDK",
+            "entry": "2026-11-13",
+            "exit": "2026-12-16",
+            "entry_close": 110.63,
+            "entry_basis": 110.62625,
+            "exit_close": 92.01,
+            "splits": {
+              "2026-11-20": 8
+            }
+          }
+        }
+      },
+      "checked_horizons": {
+        "outcomes": [
+          "1w",
+          "1m"
+        ]
+      }
     },
     {
       "ticker": "MU",
