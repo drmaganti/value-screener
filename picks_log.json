@@ -24,13 +24,13 @@
         "1w": 0.26,
         "1m": 20.19,
         "3m": 25.45,
-        "6m": null
+        "6m": 7.42
       },
       "outcomes_bench": {
         "1w": 2.17,
         "1m": 2.47,
         "3m": 5.02,
-        "6m": null
+        "6m": 1.54
       },
       "legacy_outcomes_snapshot": {
         "1w": 0.26,
@@ -47,12 +47,14 @@
       "corrected_outcomes": {
         "1w": -1.68,
         "1m": 11.06,
-        "3m": 25.45
+        "3m": 25.45,
+        "6m": 7.42
       },
       "corrected_outcomes_bench": {
         "1w": 0.62,
         "1m": 3.1,
-        "3m": 2.07
+        "3m": 2.07,
+        "6m": 3.61
       },
       "corrected_benchmark": "XIU.TO",
       "corrected_method": "exact-horizon:first-close-on-or-after",
@@ -82,13 +84,13 @@
         "1w": -1.97,
         "1m": 13.06,
         "3m": 28.23,
-        "6m": null
+        "6m": 26.96
       },
       "outcomes_bench": {
         "1w": 2.17,
         "1m": 2.47,
         "3m": 5.02,
-        "6m": null
+        "6m": 1.54
       },
       "legacy_outcomes_snapshot": {
         "1w": -1.97,
@@ -105,12 +107,14 @@
       "corrected_outcomes": {
         "1w": -2.35,
         "1m": 5.82,
-        "3m": 28.23
+        "3m": 28.23,
+        "6m": 26.96
       },
       "corrected_outcomes_bench": {
         "1w": 3.06,
         "1m": 1.63,
-        "3m": 5.28
+        "3m": 5.28,
+        "6m": 2.13
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
@@ -140,13 +144,13 @@
         "1w": 8.37,
         "1m": 19.19,
         "3m": 17.11,
-        "6m": null
+        "6m": 42.07
       },
       "outcomes_bench": {
         "1w": 2.17,
         "1m": 2.47,
         "3m": 5.02,
-        "6m": null
+        "6m": 1.54
       },
       "legacy_outcomes_snapshot": {
         "1w": 8.37,
@@ -163,12 +167,14 @@
       "corrected_outcomes": {
         "1w": 7.13,
         "1m": 18.17,
-        "3m": 17.11
+        "3m": 17.11,
+        "6m": 42.07
       },
       "corrected_outcomes_bench": {
         "1w": 3.06,
         "1m": 1.63,
-        "3m": 5.28
+        "3m": 5.28,
+        "6m": 2.13
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
@@ -198,13 +204,13 @@
         "1w": 8.76,
         "1m": 8.86,
         "3m": 19.25,
-        "6m": null
+        "6m": 21.81
       },
       "outcomes_bench": {
         "1w": 2.17,
         "1m": 2.47,
         "3m": 5.02,
-        "6m": null
+        "6m": 1.54
       },
       "legacy_outcomes_snapshot": {
         "1w": 8.76,
@@ -221,12 +227,14 @@
       "corrected_outcomes": {
         "1w": 10.08,
         "1m": 19.74,
-        "3m": 19.25
+        "3m": 19.25,
+        "6m": 21.81
       },
       "corrected_outcomes_bench": {
         "1w": 3.06,
         "1m": 1.63,
-        "3m": 5.28
+        "3m": 5.28,
+        "6m": 2.13
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
@@ -256,13 +264,13 @@
         "1w": 5.03,
         "1m": -2.74,
         "3m": 9.98,
-        "6m": null
+        "6m": -3.16
       },
       "outcomes_bench": {
         "1w": 2.17,
         "1m": 2.47,
         "3m": 5.02,
-        "6m": null
+        "6m": 1.54
       },
       "legacy_outcomes_snapshot": {
         "1w": 5.03,
@@ -279,12 +287,14 @@
       "corrected_outcomes": {
         "1w": 2.48,
         "1m": -1.98,
-        "3m": 9.98
+        "3m": 9.98,
+        "6m": -3.16
       },
       "corrected_outcomes_bench": {
         "1w": 0.62,
         "1m": 3.1,
-        "3m": 2.07
+        "3m": 2.07,
+        "6m": 3.61
       },
       "corrected_benchmark": "XIU.TO",
       "corrected_method": "exact-horizon:first-close-on-or-after",
@@ -314,13 +324,13 @@
         "1w": 9.08,
         "1m": 12.27,
         "3m": -14.72,
-        "6m": null
+        "6m": 34.23
       },
       "outcomes_bench": {
         "1w": 2.17,
         "1m": 2.47,
         "3m": 5.02,
-        "6m": null
+        "6m": 1.54
       },
       "legacy_outcomes_snapshot": {
         "1w": 9.08,
@@ -337,12 +347,14 @@
       "corrected_outcomes": {
         "1w": 8.32,
         "1m": 12.31,
-        "3m": -14.72
+        "3m": -14.72,
+        "6m": 34.23
       },
       "corrected_outcomes_bench": {
         "1w": 3.06,
         "1m": 1.63,
-        "3m": 5.28
+        "3m": 5.28,
+        "6m": 2.13
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
@@ -372,13 +384,13 @@
         "1w": 6.59,
         "1m": -17.66,
         "3m": -18.76,
-        "6m": null
+        "6m": 4.75
       },
       "outcomes_bench": {
         "1w": 2.17,
         "1m": 2.47,
         "3m": 5.02,
-        "6m": null
+        "6m": 1.54
       },
       "legacy_outcomes_snapshot": {
         "1w": 6.59,
@@ -395,12 +407,14 @@
       "corrected_outcomes": {
         "1w": 9.48,
         "1m": -16.82,
-        "3m": -18.76
+        "3m": -18.76,
+        "6m": 4.75
       },
       "corrected_outcomes_bench": {
         "1w": 3.06,
         "1m": 1.63,
-        "3m": 5.28
+        "3m": 5.28,
+        "6m": 2.13
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
@@ -430,13 +444,13 @@
         "1w": -3.91,
         "1m": 1.74,
         "3m": 28.63,
-        "6m": null
+        "6m": 36.28
       },
       "outcomes_bench": {
         "1w": 2.17,
         "1m": 2.47,
         "3m": 5.02,
-        "6m": null
+        "6m": 1.54
       },
       "legacy_outcomes_snapshot": {
         "1w": -3.91,
@@ -453,12 +467,14 @@
       "corrected_outcomes": {
         "1w": -3.98,
         "1m": 3.33,
-        "3m": 28.63
+        "3m": 28.63,
+        "6m": 36.28
       },
       "corrected_outcomes_bench": {
         "1w": 3.06,
         "1m": 1.63,
-        "3m": 5.28
+        "3m": 5.28,
+        "6m": 2.13
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
@@ -488,13 +504,13 @@
         "1w": 11.69,
         "1m": 10.36,
         "3m": 1.53,
-        "6m": null
+        "6m": 26.84
       },
       "outcomes_bench": {
         "1w": 2.17,
         "1m": 2.47,
         "3m": 5.02,
-        "6m": null
+        "6m": 1.54
       },
       "legacy_outcomes_snapshot": {
         "1w": 11.69,
@@ -511,12 +527,14 @@
       "corrected_outcomes": {
         "1w": 10.51,
         "1m": 17.39,
-        "3m": 1.53
+        "3m": 1.53,
+        "6m": 26.84
       },
       "corrected_outcomes_bench": {
         "1w": 3.06,
         "1m": 1.63,
-        "3m": 5.28
+        "3m": 5.28,
+        "6m": 2.13
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
@@ -546,13 +564,13 @@
         "1w": 6.2,
         "1m": 11.8,
         "3m": 16.96,
-        "6m": null
+        "6m": 11.21
       },
       "outcomes_bench": {
         "1w": 2.17,
         "1m": 2.47,
         "3m": 5.02,
-        "6m": null
+        "6m": 1.54
       },
       "legacy_outcomes_snapshot": {
         "1w": 6.2,
@@ -569,12 +587,14 @@
       "corrected_outcomes": {
         "1w": 6.05,
         "1m": 13.23,
-        "3m": 16.96
+        "3m": 16.96,
+        "6m": 11.21
       },
       "corrected_outcomes_bench": {
         "1w": 0.62,
         "1m": 3.1,
-        "3m": 2.07
+        "3m": 2.07,
+        "6m": 3.61
       },
       "corrected_benchmark": "XIU.TO",
       "corrected_method": "exact-horizon:first-close-on-or-after",
@@ -1901,7 +1921,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 746.9837
+      "corrected_bench_at_pick": 746.9836
     },
     {
       "ticker": "CF",
@@ -1969,7 +1989,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 746.9837
+      "corrected_bench_at_pick": 746.9836
     },
     {
       "ticker": "COP",
@@ -2037,7 +2057,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 746.9837
+      "corrected_bench_at_pick": 746.9836
     },
     {
       "ticker": "BKR",
@@ -2105,7 +2125,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 746.9837
+      "corrected_bench_at_pick": 746.9836
     },
     {
       "ticker": "EOG",
@@ -2173,7 +2193,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 746.9837
+      "corrected_bench_at_pick": 746.9836
     },
     {
       "ticker": "PTC",
@@ -2240,7 +2260,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 746.9837
+      "corrected_bench_at_pick": 746.9836
     },
     {
       "ticker": "ZTS",
@@ -2308,7 +2328,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 746.9837
+      "corrected_bench_at_pick": 746.9836
     },
     {
       "ticker": "ADBE",
@@ -2375,7 +2395,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 746.9837
+      "corrected_bench_at_pick": 746.9836
     },
     {
       "ticker": "HCA",
@@ -2442,7 +2462,7 @@
       },
       "corrected_benchmark": "SPY",
       "corrected_method": "exact-horizon:first-close-on-or-after",
-      "corrected_bench_at_pick": 746.9837
+      "corrected_bench_at_pick": 746.9836
     },
     {
       "ticker": "DHI",
@@ -7450,13 +7470,13 @@
       },
       "outcomes": {
         "1w": 11.74,
-        "1m": null,
+        "1m": 13.86,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": 6.2,
-        "1m": null,
+        "1m": 6.47,
         "3m": null,
         "6m": null
       },
@@ -7515,13 +7535,13 @@
       },
       "outcomes": {
         "1w": 10.95,
-        "1m": null,
+        "1m": 0.66,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": 3.56,
-        "1m": null,
+        "1m": 5.13,
         "3m": null,
         "6m": null
       },
@@ -7580,13 +7600,13 @@
       },
       "outcomes": {
         "1w": 6.76,
-        "1m": null,
+        "1m": -9.31,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": 6.2,
-        "1m": null,
+        "1m": 6.47,
         "3m": null,
         "6m": null
       },
@@ -7645,13 +7665,13 @@
       },
       "outcomes": {
         "1w": 2.43,
-        "1m": null,
+        "1m": 1.79,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": 6.2,
-        "1m": null,
+        "1m": 6.47,
         "3m": null,
         "6m": null
       },
@@ -7710,13 +7730,13 @@
       },
       "outcomes": {
         "1w": 2.41,
-        "1m": null,
+        "1m": -1.86,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": 6.2,
-        "1m": null,
+        "1m": 6.47,
         "3m": null,
         "6m": null
       },
@@ -7774,13 +7794,13 @@
       },
       "outcomes": {
         "1w": 1.45,
-        "1m": null,
+        "1m": 2.34,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": 6.2,
-        "1m": null,
+        "1m": 6.47,
         "3m": null,
         "6m": null
       },
@@ -7839,13 +7859,13 @@
       },
       "outcomes": {
         "1w": 13.02,
-        "1m": null,
+        "1m": 12.42,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": 3.56,
-        "1m": null,
+        "1m": 5.13,
         "3m": null,
         "6m": null
       },
@@ -7904,13 +7924,13 @@
       },
       "outcomes": {
         "1w": 4.44,
-        "1m": null,
+        "1m": 7.33,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": 6.2,
-        "1m": null,
+        "1m": 6.47,
         "3m": null,
         "6m": null
       },
@@ -7967,13 +7987,13 @@
       },
       "outcomes": {
         "1w": 5.23,
-        "1m": null,
+        "1m": -1.85,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": 6.2,
-        "1m": null,
+        "1m": 6.47,
         "3m": null,
         "6m": null
       },
@@ -8032,13 +8052,13 @@
       },
       "outcomes": {
         "1w": 2.48,
-        "1m": null,
+        "1m": 8.38,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
         "1w": 6.2,
-        "1m": null,
+        "1m": 6.47,
         "3m": null,
         "6m": null
       },
@@ -9388,13 +9408,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 7.44,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 4.5,
         "1m": null,
         "3m": null,
         "6m": null
@@ -9452,13 +9472,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 5.11,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 4.5,
         "1m": null,
         "3m": null,
         "6m": null
@@ -9517,13 +9537,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 3.66,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 4.5,
         "1m": null,
         "3m": null,
         "6m": null
@@ -9582,13 +9602,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 5.12,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 4.5,
         "1m": null,
         "3m": null,
         "6m": null
@@ -9647,13 +9667,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 0.97,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 1.34,
         "1m": null,
         "3m": null,
         "6m": null
@@ -9712,13 +9732,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -0.31,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 4.5,
         "1m": null,
         "3m": null,
         "6m": null
@@ -9776,13 +9796,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -2.1,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 4.5,
         "1m": null,
         "3m": null,
         "6m": null
@@ -9840,13 +9860,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": 17.07,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 4.5,
         "1m": null,
         "3m": null,
         "6m": null
@@ -9905,13 +9925,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -6.29,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 4.5,
         "1m": null,
         "3m": null,
         "6m": null
@@ -9970,13 +9990,13 @@
         }
       },
       "outcomes": {
-        "1w": null,
+        "1w": -8.23,
         "1m": null,
         "3m": null,
         "6m": null
       },
       "outcomes_bench": {
-        "1w": null,
+        "1w": 4.5,
         "1m": null,
         "3m": null,
         "6m": null
@@ -10615,6 +10635,652 @@
           "ps": 90.6,
           "vs_sector": 82.9,
           "analyst_upside": 100.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "LULU",
+      "name": "lululemon athletica inc.",
+      "exchange": "NasdaqGS",
+      "sector": "Consumer Cyclical",
+      "pick_date": "2026-12-28",
+      "pick_price": 96.18,
+      "benchmark": "SPY",
+      "bench_at_pick": 740.23,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 77.9,
+      "signals": {
+        "technical": 80.0,
+        "valuation": 81.3,
+        "quality": 100.0,
+        "catalyst": 30.0,
+        "pullback_pct": 0.554,
+        "rsi": 40,
+        "days_in_decline": 244,
+        "return_20d": -10.48,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 30.0,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 0.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 429 (provider cooldown); Insufficient news evidence.",
+        "catalyst_evidence": "",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 429 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 100.0,
+          "fcf_yield": 100.0,
+          "ev_ebitda": 100.0,
+          "pb": 69.4,
+          "ps": 100.0,
+          "vs_sector": 100.0,
+          "analyst_upside": 0.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "ABX.TO",
+      "name": "BARRICK MINING CORPORATION",
+      "exchange": "Toronto",
+      "sector": "Basic Materials",
+      "pick_date": "2026-12-28",
+      "pick_price": 51.23,
+      "benchmark": "XIU.TO",
+      "bench_at_pick": 53.24,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 77.8,
+      "signals": {
+        "technical": 82.2,
+        "valuation": 79.5,
+        "quality": 100.0,
+        "catalyst": 30.0,
+        "pullback_pct": 0.272,
+        "rsi": 38,
+        "days_in_decline": 229,
+        "return_20d": 3.28,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 20.6,
+          "maturity": 25.0,
+          "rsi_stability": 16.6,
+          "stabilization": 20.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 429 (provider cooldown); Insufficient news evidence.",
+        "catalyst_evidence": "",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 429 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 100.0,
+          "fcf_yield": 63.4,
+          "ev_ebitda": 100.0,
+          "pb": 71.1,
+          "ps": 59.1,
+          "vs_sector": 66.7,
+          "analyst_upside": 76.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "DECK",
+      "name": "Deckers Outdoor Corporation",
+      "exchange": "NYSE",
+      "sector": "Consumer Cyclical",
+      "pick_date": "2026-12-28",
+      "pick_price": 76.37,
+      "benchmark": "SPY",
+      "bench_at_pick": 740.23,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 76.4,
+      "signals": {
+        "technical": 80.0,
+        "valuation": 76.2,
+        "quality": 100.0,
+        "catalyst": 30.0,
+        "pullback_pct": 0.369,
+        "rsi": 40,
+        "days_in_decline": 211,
+        "return_20d": -10.74,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 30.0,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 0.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "No headline provides evidence of a structural deterioration or negative event driving the stock\u2019s weakness.",
+        "catalyst_evidence": "Why Deckers Outdoor Could Be the Ultimate Value Stock of 2027",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 98.4,
+          "fcf_yield": 85.7,
+          "ev_ebitda": 100.0,
+          "pb": 15.1,
+          "ps": 88.2,
+          "vs_sector": 75.9,
+          "analyst_upside": 70.4
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "AMP",
+      "name": "Ameriprise Financial, Inc.",
+      "exchange": "NYSE",
+      "sector": "Financial Services",
+      "pick_date": "2026-12-28",
+      "pick_price": 484.98,
+      "benchmark": "SPY",
+      "bench_at_pick": 740.23,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 75.3,
+      "signals": {
+        "technical": 51.2,
+        "valuation": 62.0,
+        "quality": 100.0,
+        "catalyst": 90.0,
+        "pullback_pct": 0.147,
+        "rsi": 42,
+        "days_in_decline": 93,
+        "return_20d": -3.96,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 5.7,
+          "maturity": 20.5,
+          "rsi_stability": 25.0,
+          "stabilization": 0.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "market",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Higher rates are reshaping cash management fees, impacting AMP's earnings.",
+        "catalyst_evidence": "3 Financial Stocks Where Higher Rates Could Reshape Cash Management Fees",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 5,
+        "valuation_parts": {
+          "earnings_yield": 87.9,
+          "fcf_yield": 79.3,
+          "pb": 0.0,
+          "ps": 84.4,
+          "vs_sector": 51.9,
+          "analyst_upside": 30.2,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "UNH",
+      "name": "UnitedHealth Group Incorporated",
+      "exchange": "NYSE",
+      "sector": "Healthcare",
+      "pick_date": "2026-12-28",
+      "pick_price": 350.35,
+      "benchmark": "SPY",
+      "bench_at_pick": 740.23,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 74.3,
+      "signals": {
+        "technical": 78.8,
+        "valuation": 72.3,
+        "quality": 71.4,
+        "catalyst": 90.0,
+        "pullback_pct": 0.187,
+        "rsi": 41,
+        "days_in_decline": 110,
+        "return_20d": 1.85,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 10.4,
+          "maturity": 23.3,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 6,
+        "quality_observations": 7,
+        "catalyst_category": "market",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 429 (provider cooldown); Broad-market weakness.",
+        "catalyst_evidence": "UnitedHealth Group (UNH) Outperforms Broader Market: What You Need to Know",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 429 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 28.6,
+          "fcf_yield": 92.0,
+          "ev_ebitda": 36.6,
+          "pb": 45.0,
+          "ps": 100.0,
+          "vs_sector": 83.3,
+          "analyst_upside": 93.2,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "ECHO",
+      "name": "EchoStar Corporation",
+      "exchange": "NasdaqGS",
+      "sector": "Communication Services",
+      "pick_date": "2026-12-28",
+      "pick_price": 102.89,
+      "benchmark": "SPY",
+      "bench_at_pick": 740.23,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 73.0,
+      "signals": {
+        "technical": 70.9,
+        "valuation": 65.0,
+        "quality": 71.4,
+        "catalyst": 90.0,
+        "pullback_pct": 0.274,
+        "rsi": 79,
+        "days_in_decline": 151,
+        "return_20d": 20.0,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 20.9,
+          "maturity": 25.0,
+          "rsi_stability": 5.0,
+          "stabilization": 20.0
+        },
+        "fscore": 6,
+        "quality_observations": 7,
+        "catalyst_category": "market",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Broad market selloff impacting space and satellite stocks.",
+        "catalyst_evidence": "Billionaire Carl Icahn Slashed His Stake in a Company With a $20 Billion SpaceX Deal by 64%",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 100.0,
+          "fcf_yield": 0.0,
+          "ev_ebitda": 35.0,
+          "pb": 80.9,
+          "ps": 79.1,
+          "vs_sector": 59.9,
+          "analyst_upside": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "TXT",
+      "name": "Textron Inc.",
+      "exchange": "NYSE",
+      "sector": "Industrials",
+      "pick_date": "2026-12-28",
+      "pick_price": 82.41,
+      "benchmark": "SPY",
+      "bench_at_pick": 740.23,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 72.9,
+      "signals": {
+        "technical": 79.8,
+        "valuation": 76.7,
+        "quality": 85.7,
+        "catalyst": 30.0,
+        "pullback_pct": 0.181,
+        "rsi": 47,
+        "days_in_decline": 213,
+        "return_20d": 1.92,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 9.8,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 8,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 429 (provider cooldown); Insufficient news evidence.",
+        "catalyst_evidence": "",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 429 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 53.5,
+          "fcf_yield": 48.8,
+          "ev_ebitda": 69.0,
+          "pb": 82.0,
+          "ps": 100.0,
+          "vs_sector": 96.6,
+          "analyst_upside": 64.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "EXPE",
+      "name": "Expedia Group, Inc.",
+      "exchange": "NasdaqGS",
+      "sector": "Consumer Cyclical",
+      "pick_date": "2026-12-28",
+      "pick_price": 235.88,
+      "benchmark": "SPY",
+      "bench_at_pick": 740.23,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 72.4,
+      "signals": {
+        "technical": 58.1,
+        "valuation": 71.3,
+        "quality": 71.4,
+        "catalyst": 90.0,
+        "pullback_pct": 0.302,
+        "rsi": 36,
+        "days_in_decline": 86,
+        "return_20d": -2.23,
+        "stabilizing": false,
+        "technical_parts": {
+          "dislocation": 24.2,
+          "maturity": 19.3,
+          "rsi_stability": 14.6,
+          "stabilization": 0.0
+        },
+        "fscore": 6,
+        "quality_observations": 7,
+        "catalyst_category": "market",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Broad market selloff driven by AI fears.",
+        "catalyst_evidence": "Opinion: Booking\u2019s Selloff Is \u201cMostly Over AI Fears Which Are Unfounded.\u201d Time to Buy?",
+        "structural_veto": false,
+        "catalyst_classification_source": "groq",
+        "catalyst_classifier_error": null,
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 60.5,
+          "fcf_yield": 91.3,
+          "ev_ebitda": 73.7,
+          "pb": 0.0,
+          "ps": 89.7,
+          "vs_sector": 54.9,
+          "analyst_upside": 100.0,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "NEM",
+      "name": "Newmont Corporation",
+      "exchange": "NYSE",
+      "sector": "Basic Materials",
+      "pick_date": "2026-12-28",
+      "pick_price": 108.69,
+      "benchmark": "SPY",
+      "bench_at_pick": 740.23,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 72.3,
+      "signals": {
+        "technical": 67.1,
+        "valuation": 71.2,
+        "quality": 100.0,
+        "catalyst": 30.0,
+        "pullback_pct": 0.192,
+        "rsi": 39,
+        "days_in_decline": 85,
+        "return_20d": 7.15,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 11.0,
+          "maturity": 19.2,
+          "rsi_stability": 16.9,
+          "stabilization": 20.0
+        },
+        "fscore": 9,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 429 (provider cooldown); Insufficient news evidence.",
+        "catalyst_evidence": "",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 429 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 70.4,
+          "fcf_yield": 87.2,
+          "ev_ebitda": 100.0,
+          "pb": 45.6,
+          "ps": 53.6,
+          "vs_sector": 51.9,
+          "analyst_upside": 61.2,
+          "yield_vs_history": 100.0
+        }
+      },
+      "outcomes": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "outcomes_bench": {
+        "1w": null,
+        "1m": null,
+        "3m": null,
+        "6m": null
+      },
+      "official": true,
+      "run_type": "scheduled"
+    },
+    {
+      "ticker": "XYL",
+      "name": "Xylem Inc.",
+      "exchange": "NYSE",
+      "sector": "Industrials",
+      "pick_date": "2026-12-28",
+      "pick_price": 98.51,
+      "benchmark": "SPY",
+      "bench_at_pick": 740.23,
+      "strategy_version": "v2",
+      "conviction": "strong",
+      "composite": 72.3,
+      "signals": {
+        "technical": 95.8,
+        "valuation": 63.9,
+        "quality": 85.7,
+        "catalyst": 30.0,
+        "pullback_pct": 0.315,
+        "rsi": 45,
+        "days_in_decline": 236,
+        "return_20d": 2.17,
+        "stabilizing": true,
+        "technical_parts": {
+          "dislocation": 25.8,
+          "maturity": 25.0,
+          "rsi_stability": 25.0,
+          "stabilization": 20.0
+        },
+        "fscore": 8,
+        "quality_observations": 7,
+        "catalyst_category": "unknown",
+        "news_status": "ok",
+        "news_error": null,
+        "catalyst_reason": "Classifier fallback after HTTP 429 (provider cooldown); Insufficient news evidence.",
+        "catalyst_evidence": "",
+        "structural_veto": false,
+        "catalyst_classification_source": "deterministic_fallback",
+        "catalyst_classifier_error": "HTTP 429 (provider cooldown)",
+        "valuation_coverage": 6,
+        "valuation_parts": {
+          "earnings_yield": 22.5,
+          "fcf_yield": 48.0,
+          "ev_ebitda": 35.6,
+          "pb": 69.8,
+          "ps": 78.7,
+          "vs_sector": 79.8,
+          "analyst_upside": 76.8,
           "yield_vs_history": 100.0
         }
       },
